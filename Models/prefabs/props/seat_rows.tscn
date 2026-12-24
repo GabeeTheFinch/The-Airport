@@ -1,0 +1,198 @@
+[gd_scene format=3 uid="uid://lvxvb84rg5v4"]
+
+[ext_resource type="PackedScene" uid="uid://d6dl32a678yf" path="res://Models/props/Airport Table/airport_table.tscn" id="1_66hho"]
+[ext_resource type="PackedScene" uid="uid://dak85meuwjo2l" path="res://Models/prefabs/props/seat.tscn" id="1_bpfax"]
+
+[node name="SeatRows" type="Node3D" unique_id=374113060]
+
+[node name="Node3D2" type="Node3D" parent="." unique_id=521307291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, 0)
+
+[node name="Airport_table" parent="Node3D2" unique_id=1589214454 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15000002, 0, -7.825001)
+
+[node name="Airport_table2" parent="Node3D2" unique_id=1642964209 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54999995, 0, -7.825001)
+
+[node name="Airport_table3" parent="Node3D2" unique_id=363241347 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15000002, 0, -5.1750007)
+
+[node name="Airport_table4" parent="Node3D2" unique_id=1795382112 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54999995, 0, -5.1750007)
+
+[node name="Airport_table5" parent="Node3D2" unique_id=1906219095 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15000002, 0, 5.125)
+
+[node name="Airport_table6" parent="Node3D2" unique_id=1339632965 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54999995, 0, 5.125)
+
+[node name="Airport_table9" parent="Node3D2" unique_id=27322508 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15000002, 0, -0.025000094)
+
+[node name="Airport_table10" parent="Node3D2" unique_id=1921737392 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54999995, 0, -0.025000094)
+
+[node name="Airport_table7" parent="Node3D2" unique_id=553340232 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15000002, 0, 7.775)
+
+[node name="Airport_table8" parent="Node3D2" unique_id=1268601300 instance=ExtResource("1_66hho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.54999995, 0, 7.775)
+
+[node name="Seat" parent="Node3D2" unique_id=1013470202 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -7.1577864)
+
+[node name="Seat3" parent="Node3D2" unique_id=1862875711 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -6.1577864)
+
+[node name="Seat33" parent="Node3D2" unique_id=1381785729 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -6.6577864)
+
+[node name="Seat35" parent="Node3D2" unique_id=1220516252 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -5.6577864)
+
+[node name="Seat37" parent="Node3D2" unique_id=1664050606 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -4.5077863)
+
+[node name="Seat39" parent="Node3D2" unique_id=942635587 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -3.507786)
+
+[node name="Seat41" parent="Node3D2" unique_id=1934262275 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -2.507786)
+
+[node name="Seat43" parent="Node3D2" unique_id=1301264100 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -1.5077862)
+
+[node name="Seat45" parent="Node3D2" unique_id=1913777141 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -0.50778615)
+
+[node name="Seat47" parent="Node3D2" unique_id=1849687287 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0.6422138)
+
+[node name="Seat49" parent="Node3D2" unique_id=155881699 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.6422138)
+
+[node name="Seat51" parent="Node3D2" unique_id=1398536590 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 2.642214)
+
+[node name="Seat53" parent="Node3D2" unique_id=1430588124 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 3.642214)
+
+[node name="Seat55" parent="Node3D2" unique_id=1749394336 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 4.642214)
+
+[node name="Seat59" parent="Node3D2" unique_id=532752122 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 5.792214)
+
+[node name="Seat61" parent="Node3D2" unique_id=1015497344 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 6.792214)
+
+[node name="Seat7" parent="Node3D2" unique_id=913031119 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -4.0077863)
+
+[node name="Seat9" parent="Node3D2" unique_id=891909316 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -3.007786)
+
+[node name="Seat11" parent="Node3D2" unique_id=2117807015 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -2.007786)
+
+[node name="Seat13" parent="Node3D2" unique_id=2030128764 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -1.0077862)
+
+[node name="Seat17" parent="Node3D2" unique_id=465938631 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1.1422138)
+
+[node name="Seat19" parent="Node3D2" unique_id=807295160 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 2.1422138)
+
+[node name="Seat21" parent="Node3D2" unique_id=1193243485 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 3.142214)
+
+[node name="Seat23" parent="Node3D2" unique_id=565442023 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 4.142214)
+
+[node name="Seat29" parent="Node3D2" unique_id=1274411216 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 6.292214)
+
+[node name="Seat31" parent="Node3D2" unique_id=193340731 instance=ExtResource("1_bpfax")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 7.292214)
+
+[node name="Node3D" type="Node3D" parent="." unique_id=583026621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, 0)
+
+[node name="Seat2" parent="Node3D" unique_id=1484980658 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -7.1577864)
+
+[node name="Seat34" parent="Node3D" unique_id=957252589 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -6.6577864)
+
+[node name="Seat36" parent="Node3D" unique_id=2017397710 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -5.6577864)
+
+[node name="Seat38" parent="Node3D" unique_id=434101326 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -4.5077863)
+
+[node name="Seat40" parent="Node3D" unique_id=901929764 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -3.507786)
+
+[node name="Seat42" parent="Node3D" unique_id=347335356 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -2.507786)
+
+[node name="Seat44" parent="Node3D" unique_id=1056758016 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -1.5077862)
+
+[node name="Seat46" parent="Node3D" unique_id=1560029677 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -0.50778615)
+
+[node name="Seat48" parent="Node3D" unique_id=2024797686 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 0.6422138)
+
+[node name="Seat50" parent="Node3D" unique_id=931450608 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 1.6422138)
+
+[node name="Seat52" parent="Node3D" unique_id=1776989542 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 2.642214)
+
+[node name="Seat54" parent="Node3D" unique_id=1655826886 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 3.642214)
+
+[node name="Seat56" parent="Node3D" unique_id=277458362 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 4.642214)
+
+[node name="Seat60" parent="Node3D" unique_id=1746065093 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 5.792214)
+
+[node name="Seat62" parent="Node3D" unique_id=8696718 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 6.792214)
+
+[node name="Seat4" parent="Node3D" unique_id=796566713 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -6.1577864)
+
+[node name="Seat8" parent="Node3D" unique_id=146616035 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -4.0077863)
+
+[node name="Seat10" parent="Node3D" unique_id=1109230787 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -3.007786)
+
+[node name="Seat12" parent="Node3D" unique_id=1635734986 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -2.007786)
+
+[node name="Seat14" parent="Node3D" unique_id=82862845 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, -1.0077862)
+
+[node name="Seat18" parent="Node3D" unique_id=361559046 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 1.1422138)
+
+[node name="Seat20" parent="Node3D" unique_id=1562891185 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 2.1422138)
+
+[node name="Seat22" parent="Node3D" unique_id=2118993734 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 3.142214)
+
+[node name="Seat24" parent="Node3D" unique_id=1010638405 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 4.142214)
+
+[node name="Seat30" parent="Node3D" unique_id=1089237475 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 6.292214)
+
+[node name="Seat32" parent="Node3D" unique_id=245814934 instance=ExtResource("1_bpfax")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -0.3, 0, 7.292214)

@@ -1,0 +1,106 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://c71yky4o7wbxe"
+path="res://.godot/imported/femaleplaceholderCharWalkCycleanim.glb-238a9c5396f25a23ac151f8e12ded1a6.scn"
+
+[deps]
+
+source_file="res://Player/Models/Placeholders/imports/femaleplaceholderCharWalkCycleanim.glb"
+dest_files=["res://.godot/imported/femaleplaceholderCharWalkCycleanim.glb-238a9c5396f25a23ac151f8e12ded1a6.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=2
+meshes/lightmap_texel_size=0.1
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=false
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=false
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"animations": {
+"Crouch_Fwd": {
+"settings/loop_mode": 1
+},
+"Crouch_Idle": {
+"settings/loop_mode": 1
+},
+"Dance": {
+"settings/loop_mode": 1
+},
+"Driving": {
+"settings/loop_mode": 1
+},
+"Idle": {
+"settings/loop_mode": 1
+},
+"Idle_Talking": {
+"settings/loop_mode": 1
+},
+"Idle_Torch": {
+"settings/loop_mode": 1
+},
+"Jog_Fwd": {
+"settings/loop_mode": 1
+},
+"Jump": {
+"settings/loop_mode": 1
+},
+"Pistol_Idle": {
+"settings/loop_mode": 1
+},
+"Push": {
+"settings/loop_mode": 1
+},
+"Sitting_Idle": {
+"settings/loop_mode": 1
+},
+"Sitting_Talking": {
+"settings/loop_mode": 1
+},
+"Spell_Simple_Idle": {
+"settings/loop_mode": 1
+},
+"Sprint": {
+"settings/loop_mode": 1
+},
+"Swim_Fwd": {
+"settings/loop_mode": 1
+},
+"Swim_Idle": {
+"settings/loop_mode": 1
+},
+"Walk": {
+"settings/loop_mode": 1
+},
+"Walk_Formal": {
+"settings/loop_mode": 1
+}
+}
+}
+gltf/naming_version=1
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

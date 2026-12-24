@@ -1,28 +1,32 @@
-[gd_resource type="Environment" load_steps=3 format=3 uid="uid://dk2ck6n8ed5vv"]
+[gd_resource type="Environment" format=3 uid="uid://dk2ck6n8ed5vv"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hhlc5"]
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8m83r"]
 sky_top_color = Color(0, 0.12549, 0.278431, 1)
 sky_horizon_color = Color(0.258824, 0.341176, 0.341176, 1)
 ground_bottom_color = Color(0.2, 0.168627, 0.133333, 1)
 ground_horizon_color = Color(0.611765, 0.643137, 0.74902, 1)
 
-[sub_resource type="Sky" id="Sky_xd5r8"]
-sky_material = SubResource("ProceduralSkyMaterial_hhlc5")
+[sub_resource type="Sky" id="Sky_kyyl1"]
+sky_material = SubResource("ProceduralSkyMaterial_8m83r")
 
 [resource]
 background_mode = 1
 background_energy_multiplier = 0.0
-sky = SubResource("Sky_xd5r8")
+sky = SubResource("Sky_kyyl1")
 ambient_light_energy = 0.0
+reflected_light_source = 1
 tonemap_mode = 2
 tonemap_white = 6.0
+ssr_enabled = true
 ssao_enabled = true
 sdfgi_use_occlusion = true
 sdfgi_read_sky_light = false
 sdfgi_energy = 2.5
-fog_light_color = Color(0, 0, 0, 1)
-fog_density = 0.0
-fog_sky_affect = 0.0
+fog_mode = 1
+fog_light_color = Color(1, 1, 1, 1)
+fog_density = 1.0
+fog_depth_end = 80.0
 volumetric_fog_enabled = true
-volumetric_fog_gi_inject = 0.35
+volumetric_fog_ambient_inject = 1.0
 adjustment_enabled = true
+adjustment_contrast = 1.4

@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://3tcx7s1g2ap6"]
+
+[ext_resource type="PackedScene" uid="uid://qaadlrolvl8u" path="res://Player/Models/Placeholders/ual_1_standard.tscn" id="1_evukk"]
+[ext_resource type="Script" uid="uid://cvqnqv0mt4adw" path="res://Player/scripts/PlayerCharacter.gd" id="1_svflk"]
+[ext_resource type="Script" uid="uid://boekiy3i0at58" path="res://Player/scripts/ControllerComponent.gd" id="3_bquxj"]
+[ext_resource type="Script" uid="uid://dp5c6x5w2vhqj" path="res://Player/scripts/HealthComponent.gd" id="4_svflk"]
+[ext_resource type="Shader" uid="uid://bgthg78vhdom" path="res://shaders/BloodEffect.gdshader" id="5_ay2yp"]
+[ext_resource type="Script" uid="uid://cq05bumhsv4tb" path="res://Player/scripts/AnimationComponent.gd" id="6_jy18y"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bquxj"]
+render_priority = 0
+shader = ExtResource("5_ay2yp")
+shader_parameter/blood_color = Color(0.35, 0.01, 0.01, 1)
+shader_parameter/blood_amount = 1.0
+shader_parameter/splatter_scale = 25.0
+shader_parameter/edge_softness = 0.08
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fh5ko"]
+radius = 0.1
+height = 1.6
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_fh5ko"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fh5ko"]
+animation = &"Global/Idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_bquxj"]
+animation = &"Global/Walk"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7q5vd"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_d7dne"]
+advance_mode = 2
+advance_expression = "IsRunning"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_svflk"]
+advance_mode = 2
+advance_expression = "!IsRunning
+"
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_lk6pk"]
+states/Global_Idle/node = SubResource("AnimationNodeAnimation_fh5ko")
+states/Global_Idle/position = Vector2(452.66666, 82)
+states/Global_Walk/node = SubResource("AnimationNodeAnimation_bquxj")
+states/Global_Walk/position = Vector2(452.2222, 189.33333)
+states/Start/position = Vector2(228, 88)
+transitions = ["Start", "Global_Idle", SubResource("AnimationNodeStateMachineTransition_7q5vd"), "Global_Idle", "Global_Walk", SubResource("AnimationNodeStateMachineTransition_d7dne"), "Global_Walk", "Global_Idle", SubResource("AnimationNodeStateMachineTransition_svflk")]
+graph_offset = Vector2(-139, -135)
+
+[node name="TP-Player3D" type="CharacterBody3D" unique_id=272946392 node_paths=PackedStringArray("Health_Component", "Controller_Component", "Animation_Component")]
+collision_layer = 4
+collision_mask = 3
+floor_constant_speed = true
+script = ExtResource("1_svflk")
+Player_Health = 40.0
+Debug_Mode = true
+Health_Component = NodePath("HealthComponent")
+Controller_Component = NodePath("ControllerComponent")
+Animation_Component = NodePath("AnimationComponent")
+
+[node name="HealthComponent" type="Node" parent="." unique_id=9870139 node_paths=PackedStringArray("Entity_Model")]
+script = ExtResource("4_svflk")
+Entity_Model = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/Mannequin")
+BloodShader = SubResource("ShaderMaterial_bquxj")
+metadata/_custom_type_script = "uid://dp5c6x5w2vhqj"
+
+[node name="ControllerComponent" type="Node" parent="." unique_id=1658201158 node_paths=PackedStringArray("Character", "CharacterModel", "Flashlight", "Flashlight_Indirect", "Flashlight_audio", "Animation_Component", "Health_Component", "SpringCamera", "Camera", "CameraPivot")]
+script = ExtResource("3_bquxj")
+Character = NodePath("..")
+CharacterModel = NodePath("../UAL1_Standard")
+Flashlight = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/SpotLight3D")
+Flashlight_Indirect = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/OmniLight3D")
+Flashlight_audio = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/AudioStreamPlayer3D")
+Animation_Component = NodePath("../AnimationComponent")
+Health_Component = NodePath("../HealthComponent")
+SpringCamera = NodePath("../CameraPivot/SpringArm3D")
+Camera = NodePath("../CameraPivot/SpringArm3D/Camera3D")
+CameraPivot = NodePath("../CameraPivot")
+metadata/_custom_type_script = "uid://boekiy3i0at58"
+
+[node name="AnimationComponent" type="Node" parent="." unique_id=242474710 node_paths=PackedStringArray("Animator", "AnimatorTree", "Camera", "LookAt3D")]
+script = ExtResource("6_jy18y")
+Animator = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/AnimationPlayer")
+AnimatorTree = NodePath("../AnimationTree")
+Camera = NodePath("../CameraPivot/SpringArm3D/Camera3D")
+LookAt3D = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/LookAtModifier3D")
+metadata/_custom_type_script = "uid://cq05bumhsv4tb"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1305165467]
+transform = Transform3D(0.8500002, 0, 0, 0, 0.8500002, 0, 0, 0, 0.8500002, 0, 0.68, 0)
+shape = SubResource("CapsuleShape3D_fh5ko")
+
+[node name="UAL1_Standard" parent="." unique_id=1435082512 instance=ExtResource("1_evukk")]
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=489338434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1008437, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=1499915363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2933839, 0, 0)
+shape = SubResource("SphereShape3D_fh5ko")
+spring_length = -0.9
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=1163811094]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.112, -0.9)
+far = 500.0
+
+[node name="DarkLight" type="OmniLight3D" parent="CameraPivot" unique_id=865018531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, -0.00084364414, 0.1)
+layers = 7
+light_energy = 0.01
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 0.0
+light_size = 1.0
+light_specular = 0.0
+light_bake_mode = 0
+omni_range = 4.0
+omni_attenuation = 0.5
+
+[node name="Control" type="Control" parent="." unique_id=306328622]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=691793450]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -2.5
+offset_top = -2.5
+offset_right = 2.5
+offset_bottom = 2.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=1305781855]
+active = false
+root_node = NodePath("../UAL1_Standard/Armature/GeneralSkeleton")
+tree_root = SubResource("AnimationNodeStateMachine_lk6pk")
+anim_player = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/AnimationPlayer")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2104157655]
+
+[editable path="UAL1_Standard"]

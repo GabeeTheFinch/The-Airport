@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://d1qkr08n8rlpo"]
+
+[node name="Store_Basic" type="Node3D" unique_id=1896650149]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=703296894]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=402374699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+size = Vector3(8, 0.1, 6)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1183819241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.95, 0)
+size = Vector3(8, 0.1, 6)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=365712203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 2.95)
+size = Vector3(8, 2, 0.1)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1211472486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 1, 0)
+size = Vector3(0.1, 2, 6)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1059361850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.91, 1, 0.444)
+size = Vector3(0.1, 2, 0.1)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=19719663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.91, 1.5, -0.006000012)
+size = Vector3(0.1, 0.1, 0.8)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=40715772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -2.95)
+size = Vector3(8, 2, 0.1)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1901914145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.91, 1, -0.444)
+size = Vector3(0.1, 2, 0.1)
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=620059092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, -0.05, 0)
+radius = 3.0
+height = 0.1
+sides = 19
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=1341782429]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.95, 0)
+radius = 3.0
+height = 0.1
+sides = 19

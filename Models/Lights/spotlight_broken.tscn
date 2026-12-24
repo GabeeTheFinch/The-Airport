@@ -1,8 +1,18 @@
-[gd_scene load_steps=2 format=3 uid="uid://dbuulp5flt325"]
+[gd_scene format=3 uid="uid://dbuulp5flt325"]
 
-[ext_resource type="Script" path="res://Models/Lights/spotlight_broken.gd" id="1_fjgt4"]
+[ext_resource type="Script" uid="uid://q228onwdgi1i" path="res://Models/Lights/spotlight_broken.gd" id="1_fjgt4"]
 
-[node name="Spotlight_Broken" type="SpotLight3D"]
-transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.5, 0)
+[node name="Spotlight_Broken" type="SpotLight3D" unique_id=2100101040 groups=["Power_Lights"]]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0)
+light_color = Color(1, 0.972549, 0.8666667, 1)
 light_energy = 7.0
+light_bake_mode = 0
 script = ExtResource("1_fjgt4")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=26591778]
+light_color = Color(1, 0.972549, 0.8666667, 1)
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_shadow = 10.0
+distance_fade_length = 5.0

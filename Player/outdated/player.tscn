@@ -1,6 +1,6 @@
-[gd_scene load_steps=12 format=3 uid="uid://h7c2nipeg7wv"]
+[gd_scene format=3 uid="uid://h7c2nipeg7wv"]
 
-[ext_resource type="Script" path="res://Player/player.gd" id="1_7ut02"]
+[ext_resource type="Script" uid="uid://lxgroj8eip55" path="res://Player/outdated/player.gd" id="1_7ut02"]
 [ext_resource type="AudioStream" uid="uid://b6yejxl8xlko5" path="res://Player/audio/FlashLightSound.WAV" id="2_0d2dr"]
 [ext_resource type="Material" uid="uid://bicuytk2megcw" path="res://Textures/Placeholders/PlaceHolder_material_3.tres" id="2_vaw2i"]
 [ext_resource type="Texture2D" uid="uid://c8wmvrd56dctl" path="res://Textures/lights/Projector_Flashlight.png" id="4_tny6k"]
@@ -83,8 +83,8 @@ tracks/2/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_5i1a6"]
 _data = {
-"CameraAnimTest": SubResource("Animation_fiye5"),
-"RESET": SubResource("Animation_n5gdl")
+&"CameraAnimTest": SubResource("Animation_fiye5"),
+&"RESET": SubResource("Animation_n5gdl")
 }
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_21014"]
@@ -97,16 +97,16 @@ corner_radius_bottom_left = 790
 [sub_resource type="BoxShape3D" id="BoxShape3D_dw1nd"]
 size = Vector3(0.8, 0.3, 0.8)
 
-[node name="Player" type="CharacterBody3D"]
+[node name="Player" type="CharacterBody3D" unique_id=58638793]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 collision_layer = 4
 collision_mask = 3
 script = ExtResource("1_7ut02")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1009371628]
 shape = SubResource("CapsuleShape3D_ckgdl")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=1971881742]
 material_override = ExtResource("2_vaw2i")
 transparency = 0.5
 cast_shadow = 0
@@ -115,20 +115,18 @@ gi_mode = 0
 mesh = SubResource("CapsuleMesh_26458")
 skeleton = NodePath("../..")
 
-[node name="Neck" type="Node3D" parent="."]
+[node name="Neck" type="Node3D" parent="." unique_id=96697155]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.493447, 0)
 
-[node name="Camera3D" type="Camera3D" parent="Neck"]
+[node name="Camera3D" type="Camera3D" parent="Neck" unique_id=935524091]
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Neck/Camera3D"]
-libraries = {
-"": SubResource("AnimationLibrary_5i1a6")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Neck/Camera3D" unique_id=2092652645]
+libraries/ = SubResource("AnimationLibrary_5i1a6")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Neck/Camera3D"]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Neck/Camera3D" unique_id=933035904]
 stream = ExtResource("2_0d2dr")
 
-[node name="SpotLight3D" type="SpotLight3D" parent="Neck/Camera3D"]
+[node name="SpotLight3D" type="SpotLight3D" parent="Neck/Camera3D" unique_id=993266311]
 light_energy = 0.0
 light_indirect_energy = 0.0
 light_volumetric_fog_energy = 0.0
@@ -139,7 +137,7 @@ spot_attenuation = 1.04
 spot_angle = 25.0
 spot_angle_attenuation = 6.73
 
-[node name="Control" type="Control" parent="Neck"]
+[node name="Control" type="Control" parent="Neck" unique_id=1717090483]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -148,7 +146,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Panel" type="Panel" parent="Neck/Control"]
+[node name="Panel" type="Panel" parent="Neck/Control" unique_id=1571820889]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -164,7 +162,7 @@ grow_vertical = 2
 mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_21014")
 
-[node name="ShapeCast3D" type="ShapeCast3D" parent="."]
+[node name="ShapeCast3D" type="ShapeCast3D" parent="." unique_id=1021896070]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("BoxShape3D_dw1nd")
 target_position = Vector3(0, 0, 0)

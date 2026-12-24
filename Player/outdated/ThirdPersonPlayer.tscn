@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://d354rfhxvhmve"]
+
+[ext_resource type="Script" uid="uid://bktnukt1q2x1m" path="res://Player/outdated/third_person_player.gd" id="1_tmlv1"]
+[ext_resource type="PackedScene" uid="uid://qaadlrolvl8u" path="res://Player/Models/Placeholders/ual_1_standard.tscn" id="2_fpqjj"]
+[ext_resource type="Script" uid="uid://bkgk2fycrth2f" path="res://Player/outdated/cameratps.gd" id="2_s0n3n"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_oni8a"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_pna2r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n3qs0"]
+
+[node name="ThirdPersonPlayer" type="CharacterBody3D" unique_id=1631717429 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_tmlv1")
+walk_speed = 1.0
+run_speed = 3.0
+animation_player = NodePath("PlayerMesh/UAL1_Standard/AnimationPlayer")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2136374086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_oni8a")
+
+[node name="PlayerMesh" type="Node3D" parent="." unique_id=563430523]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="PlayerMesh" unique_id=580352204]
+visible = false
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="PlayerMesh/MeshInstance3D" unique_id=343013238]
+transform = Transform3D(1, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.5, 0.4)
+mesh = SubResource("BoxMesh_pna2r")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="PlayerMesh/MeshInstance3D/MeshInstance3D" unique_id=1674114559]
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="PlayerMesh/MeshInstance3D/MeshInstance3D" unique_id=1222239700]
+
+[node name="ShapeCast3D" type="ShapeCast3D" parent="PlayerMesh/MeshInstance3D" unique_id=765721611]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 2, 0)
+shape = SubResource("BoxShape3D_n3qs0")
+
+[node name="UAL1_Standard" parent="PlayerMesh" unique_id=1435082512 instance=ExtResource("2_fpqjj")]
+
+[node name="Mannequin" parent="PlayerMesh/UAL1_Standard/Armature/GeneralSkeleton" parent_id_path=PackedInt32Array(1435082512, 63361471) index="0" unique_id=323878765]
+gi_mode = 2
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1541279440]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 1.5026641, 0)
+script = ExtResource("2_s0n3n")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=1439393778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0, 0)
+spring_length = 0.8
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=454739997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.8)
+
+[editable path="PlayerMesh/UAL1_Standard"]

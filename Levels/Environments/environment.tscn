@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ewgnuks0fyd4"]
+
+[ext_resource type="Script" uid="uid://d00tdorwf5h2v" path="res://Levels/Environments/environment.gd" id="1_7v3k1"]
+[ext_resource type="Environment" uid="uid://dk2ck6n8ed5vv" path="res://Levels/Environments/Base_environment.tres" id="2_ts7n1"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_cg0vg"]
+
+[node name="Environment" type="Node3D" unique_id=291372822]
+script = ExtResource("1_7v3k1")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1681943689]
+environment = ExtResource("2_ts7n1")
+camera_attributes = SubResource("CameraAttributesPractical_cg0vg")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1741434350]
+transform = Transform3D(-1, -8.74228e-08, 0, 8.44439e-08, -0.965926, 0.258819, -2.26267e-08, 0.258819, 0.965926, 0, 0, 0)
+light_color = Color(0.831373, 0.901961, 1, 1)
+light_volumetric_fog_energy = 0.5
+light_bake_mode = 1
+shadow_enabled = true
+sky_mode = 1
+directional_shadow_blend_splits = true
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=47604472]
+transform = Transform3D(-1, -8.74228e-08, 0, 8.44439e-08, -0.965926, 0.258819, -2.26267e-08, 0.258819, 0.965926, 0, 0, 0)
+light_color = Color(0.831373, 0.901961, 1, 1)
+light_volumetric_fog_energy = 0.5
+sky_mode = 1
+directional_shadow_blend_splits = true

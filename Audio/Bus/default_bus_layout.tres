@@ -1,5 +1,27 @@
 [gd_resource type="AudioBusLayout" format=3 uid="uid://b21tbcet1ow22"]
 
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_h04wu"]
+resource_name = "Reverb"
+
+[sub_resource type="AudioEffectBandLimitFilter" id="AudioEffectBandLimitFilter_h04wu"]
+resource_name = "BandLimitFilter"
+
+[sub_resource type="AudioEffectCompressor" id="AudioEffectCompressor_h04wu"]
+resource_name = "Compressor"
+ratio = 20.0
+gain = 1.0
+
+[sub_resource type="AudioEffectHighPassFilter" id="AudioEffectHighPassFilter_h04wu"]
+resource_name = "HighPassFilter"
+cutoff_hz = 500.0
+
+[sub_resource type="AudioEffectLowPassFilter" id="AudioEffectLowPassFilter_h04wu"]
+resource_name = "LowPassFilter"
+cutoff_hz = 3000.0
+
+[sub_resource type="AudioEffectRecord" id="AudioEffectRecord_h04wu"]
+resource_name = "Record"
+
 [resource]
 bus/1/name = &"Music"
 bus/1/solo = false
@@ -13,3 +35,21 @@ bus/2/mute = false
 bus/2/bypass_fx = false
 bus/2/volume_db = 0.0
 bus/2/send = &"Master"
+bus/3/name = &"Announcer"
+bus/3/solo = false
+bus/3/mute = false
+bus/3/bypass_fx = false
+bus/3/volume_db = 0.0
+bus/3/send = &"Master"
+bus/3/effect/0/effect = SubResource("AudioEffectReverb_h04wu")
+bus/3/effect/0/enabled = true
+bus/3/effect/1/effect = SubResource("AudioEffectBandLimitFilter_h04wu")
+bus/3/effect/1/enabled = true
+bus/3/effect/2/effect = SubResource("AudioEffectCompressor_h04wu")
+bus/3/effect/2/enabled = true
+bus/3/effect/3/effect = SubResource("AudioEffectHighPassFilter_h04wu")
+bus/3/effect/3/enabled = true
+bus/3/effect/4/effect = SubResource("AudioEffectLowPassFilter_h04wu")
+bus/3/effect/4/enabled = true
+bus/3/effect/5/effect = SubResource("AudioEffectRecord_h04wu")
+bus/3/effect/5/enabled = true

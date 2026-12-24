@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cit7yv7o753xh"]
+
+[ext_resource type="Script" uid="uid://c3yohebc0ug1e" path="res://Models/interactables/power_controller.gd" id="1_nipda"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_nipda"]
+radius = 2.0
+
+[node name="PowerController" type="Node3D" unique_id=541232436]
+script = ExtResource("1_nipda")
+
+[node name="InteractRange" type="Area3D" parent="." unique_id=2127475771]
+collision_layer = 2
+collision_mask = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractRange" unique_id=594551640]
+shape = SubResource("SphereShape3D_nipda")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1617172516]
+billboard = 1
+no_depth_test = true
+text = "
+"

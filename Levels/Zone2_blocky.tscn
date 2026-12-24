@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://6kj8tdp7cr8"]
+
+[ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment.tscn" id="1_54hbo"]
+[ext_resource type="PackedScene" uid="uid://3tcx7s1g2ap6" path="res://Player/tp_player_3d.tscn" id="1_es63r"]
+
+[sub_resource type="PrismMesh" id="PrismMesh_mtdkg"]
+size = Vector3(10, 1, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v2hcp"]
+size = Vector3(10, 1, 10)
+
+[node name="Node3D" type="Node3D" unique_id=1947617353]
+
+[node name="Environment" parent="." unique_id=291372822 instance=ExtResource("1_54hbo")]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=110451909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.15, -0.04999999, 0)
+size = Vector3(10.3, 0.1, 4)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=985303347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6, 1.95, 2.05)
+size = Vector3(13.2, 4.1, 0.1)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1363835067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6, 1.95, -2.05)
+size = Vector3(13.2, 4.1, 0.1)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1087532266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.8, 0.9499999, -8.6)
+size = Vector3(13.400001, 0.1, 21.2)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=741657005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.1, 0.5, 0)
+mesh = SubResource("PrismMesh_mtdkg")
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=307264315]
+transform = Transform3D(-5.9604645e-08, 0, -1, 0, 1, 0, 1, 0, -5.9604645e-08, -11.5, 2.0000002, -7.9)
+visible = false
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=780523480]
+radius = 10.0
+sides = 32
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=1509098843]
+operation = 2
+radius = 9.9
+height = 2.1
+sides = 32
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=722306472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05000019, 0, -5.9)
+operation = 2
+size = Vector3(22.9, 2.1, 12.8)
+
+[node name="CSGCombiner3D2" type="CSGCombiner3D" parent="." unique_id=202547201]
+transform = Transform3D(-5.9604645e-08, 0, -1, 0, 1, 0, 1, 0, -5.9604645e-08, -11.5, 2.0000002, -7.9)
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGCombiner3D2" unique_id=7108748]
+radius = 6.0
+sides = 32
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGCombiner3D2" unique_id=141342496]
+operation = 2
+radius = 5.9
+height = 2.1
+sides = 32
+
+[node name="TP-Player3D" parent="." unique_id=272946392 instance=ExtResource("1_es63r")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.2, 0, -0.2)
+Can_Use_Light = true
+Debug_Mode = true
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=529676125]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=557912695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_v2hcp")

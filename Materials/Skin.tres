@@ -1,0 +1,23 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c2g2dyglxqlli"]
+
+[ext_resource type="Shader" uid="uid://bgthg78vhdom" path="res://shaders/BloodEffect.gdshader" id="1_cx5vb"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6qmxu"]
+render_priority = 0
+shader = ExtResource("1_cx5vb")
+shader_parameter/blood_color = Color(0.6119791, 0.020628504, 0.020628504, 1)
+shader_parameter/blood_amount = 0.0
+shader_parameter/splatter_scale = 25.0
+shader_parameter/edge_softness = 0.10000000405148
+
+[resource]
+next_pass = SubResource("ShaderMaterial_6qmxu")
+albedo_color = Color(1, 0.8392157, 0.627451, 1)
+metallic = 0.1
+metallic_specular = 1.0
+subsurf_scatter_enabled = true
+subsurf_scatter_strength = 0.1
+subsurf_scatter_skin_mode = true
+subsurf_scatter_transmittance_enabled = true
+subsurf_scatter_transmittance_depth = 0.8
+subsurf_scatter_transmittance_boost = 1.0
