@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://g56k3v26qn3f" path="res://Player/scripts/blood_particles.tscn" id="3_cmjr2"]
 [ext_resource type="AnimationLibrary" uid="uid://ditg5hxeo4rgl" path="res://Animations/Placeholders/Imported/Global.res" id="3_j58qt"]
 [ext_resource type="Material" uid="uid://c2g2dyglxqlli" path="res://Materials/Skin.tres" id="3_ovw4j"]
+[ext_resource type="Texture2D" uid="uid://c8wmvrd56dctl" path="res://Textures/lights/Projector_Flashlight.png" id="4_ovw4j"]
 
 [node name="UAL1_Standard" unique_id=1435082512 instance=ExtResource("1_q0r71")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
@@ -231,6 +232,7 @@ emitting = false
 [node name="SpotLight3D" type="SpotLight3D" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="4" unique_id=1129807512]
 transform = Transform3D(-0.9659258, 0.008416183, 0.2586822, -0.016823146, 0.99531597, -0.0952005, -0.25827175, -0.09630847, -0.96125984, 0, 0.2, 0.1)
 light_energy = 0.0
+light_projector = ExtResource("4_ovw4j")
 light_size = 0.2
 light_bake_mode = 0
 shadow_enabled = true

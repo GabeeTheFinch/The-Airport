@@ -142,6 +142,30 @@ Health_Component = NodePath("HealthComponent")
 Controller_Component = NodePath("ControllerComponent")
 Animation_Component = NodePath("AnimationComponent")
 
+[node name="Control" type="Control" parent="." unique_id=306328622]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=691793450]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -2.5
+offset_top = -2.5
+offset_right = 2.5
+offset_bottom = 2.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
 [node name="AnimationComponent" type="Node" parent="." unique_id=242474710 node_paths=PackedStringArray("Animator", "Animator2", "AnimatorTree", "CharacterModel", "Camera", "LookAt3D")]
 script = ExtResource("6_jy18y")
 Animator = NodePath("../UAL1_Standard/AnimationPlayer")
@@ -210,30 +234,6 @@ light_specular = 0.0
 light_bake_mode = 0
 omni_range = 4.0
 omni_attenuation = 0.5
-
-[node name="Control" type="Control" parent="." unique_id=306328622]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-
-[node name="ColorRect" type="ColorRect" parent="Control" unique_id=691793450]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -2.5
-offset_top = -2.5
-offset_right = 2.5
-offset_bottom = 2.5
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
 
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=1305781855]
 active = false

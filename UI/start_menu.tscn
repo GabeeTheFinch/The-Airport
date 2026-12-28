@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://blx87g430xaad"]
+[gd_scene format=3 uid="uid://blx87g430xaad"]
 
-[ext_resource type="Script" path="res://UI/scripts/start_menu.gd" id="1_4rfvp"]
+[ext_resource type="Script" uid="uid://cy5yljnsbhq5v" path="res://UI/scripts/start_menu.gd" id="1_4rfvp"]
 
-[node name="Start Menu" type="Control"]
+[node name="Start Menu" type="Control" unique_id=233603837]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +11,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_4rfvp")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1995816710]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,22 +23,17 @@ theme_override_constants/margin_top = 25
 theme_override_constants/margin_right = 25
 theme_override_constants/margin_bottom = 50
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=2054253653]
 layout_mode = 2
 
-[node name="Zone1" type="Button" parent="MarginContainer/VBoxContainer"]
+[node name="Zone1" type="Button" parent="MarginContainer/VBoxContainer" unique_id=355870940]
 layout_mode = 2
 size_flags_vertical = 10
 text = "Zone1_blocky"
 
-[node name="Testing" type="Button" parent="MarginContainer/VBoxContainer"]
-layout_mode = 2
-text = "map_player_testing"
-
-[node name="Node3D" type="Button" parent="MarginContainer/VBoxContainer"]
+[node name="Node3D" type="Button" parent="MarginContainer/VBoxContainer" unique_id=346457965]
 layout_mode = 2
 text = "node_3d"
 
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Zone1" to="." method="_on_zone_1_pressed"]
-[connection signal="pressed" from="MarginContainer/VBoxContainer/Testing" to="." method="_on_testing_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Node3D" to="." method="_on_node_3d_pressed"]
