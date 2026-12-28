@@ -516,11 +516,10 @@ metadata/_custom_type_script = "uid://dbp3side4hbn"
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=275995734]
 quality = 3
 bounces = 16
-bounce_indirect_energy = 1.5
+bounce_indirect_energy = 2.0
 directional = true
 specular_intensity = 1.0
 interior = true
-denoiser_strength = 0.05
 light_data = ExtResource("2_r55in")
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1625507883]

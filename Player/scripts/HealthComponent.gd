@@ -1,14 +1,18 @@
 class_name HealthComponent extends Node
 
 
-@export var Health : float = 100 :
+@export var Health: float = 100 :
 	set(value):
 		Health = clamp(value, 0, Max_Health)
 		print(Health)
 		Set_Blood_Coverage(value)
-@export var Max_Health : float = 100
-@export var Entity_Model : MeshInstance3D
+@export var Max_Health: float = 100
+@export var Entity_Model: MeshInstance3D
 @export var BloodShader: ShaderMaterial
+@export var BloodParticle1: GPUParticles3D
+@export var BloodParticle2: GPUParticles3D
+@export var BloodParticle3: GPUParticles3D
+@export var BloodParticle4: GPUParticles3D
 
 signal Damaged(DamageTaken)
 signal Healed(HealAmount)
@@ -27,6 +31,28 @@ func Set_Blood_Coverage(value) -> void:
 	var ChangedAmount = 1 - (value / 100)
 	if Entity_Model:
 		Entity_Model.get_surface_override_material(0).get_next_pass().set_shader_parameter("blood_amount", clamp(ChangedAmount, 0, 0.9))
+		
+		if Health > 80:
+			BloodParticle1.emitting = true
+			BloodParticle2.emitting = false
+			BloodParticle3.emitting = false
+			BloodParticle4.emitting = false
+		if Health <= 80:
+			BloodParticle1.emitting = true
+			BloodParticle2.emitting = true
+			BloodParticle3.emitting = false
+			BloodParticle4.emitting = false
+		if Health <= 50:
+			BloodParticle1.emitting = true
+			BloodParticle2.emitting = true
+			BloodParticle3.emitting = true
+			BloodParticle4.emitting = false
+		if Health <= 50:
+			BloodParticle1.emitting = true
+			BloodParticle2.emitting = true
+			BloodParticle3.emitting = true
+			BloodParticle4.emitting = true
+			
 		print("blooding")
 
 func Damage(value) -> void:

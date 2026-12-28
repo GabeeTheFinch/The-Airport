@@ -60,10 +60,14 @@ Health_Component = NodePath("HealthComponent")
 Controller_Component = NodePath("ControllerComponent")
 Animation_Component = NodePath("AnimationComponent")
 
-[node name="HealthComponent" type="Node" parent="." unique_id=9870139 node_paths=PackedStringArray("Entity_Model")]
+[node name="HealthComponent" type="Node" parent="." unique_id=9870139 node_paths=PackedStringArray("Entity_Model", "BloodParticle1", "BloodParticle2", "BloodParticle3", "BloodParticle4")]
 script = ExtResource("4_svflk")
 Entity_Model = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/Mannequin")
 BloodShader = SubResource("ShaderMaterial_bquxj")
+BloodParticle1 = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/Blood_Particles")
+BloodParticle2 = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/Blood_Particles2")
+BloodParticle3 = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/Blood_Particles3")
+BloodParticle4 = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/Blood_Particles4")
 metadata/_custom_type_script = "uid://dp5c6x5w2vhqj"
 
 [node name="ControllerComponent" type="Node" parent="." unique_id=1658201158 node_paths=PackedStringArray("Character", "CharacterModel", "Flashlight", "Flashlight_Indirect", "Flashlight_audio", "Animation_Component", "Health_Component", "SpringCamera", "Camera", "CameraPivot")]

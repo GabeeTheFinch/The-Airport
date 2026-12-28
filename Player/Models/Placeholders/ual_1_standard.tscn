@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dcdrajr4cbqw2" path="res://Player/Models/Placeholders/imports/UAL1_Standard.glb" id="1_q0r71"]
 [ext_resource type="AudioStream" uid="uid://b6yejxl8xlko5" path="res://Player/audio/FlashLightSound.WAV" id="2_lk6pk"]
+[ext_resource type="PackedScene" uid="uid://g56k3v26qn3f" path="res://Player/scripts/blood_particles.tscn" id="3_cmjr2"]
 [ext_resource type="AnimationLibrary" uid="uid://ditg5hxeo4rgl" path="res://Animations/Placeholders/Imported/Global.res" id="3_j58qt"]
 [ext_resource type="Material" uid="uid://c2g2dyglxqlli" path="res://Materials/Skin.tres" id="3_ovw4j"]
 
@@ -212,7 +213,22 @@ secondary_damp_threshold = 1.0
 bone_name = "Head"
 bone_idx = 54
 
-[node name="SpotLight3D" type="SpotLight3D" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="0" unique_id=1129807512]
+[node name="Blood_Particles" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="0" unique_id=660107773 instance=ExtResource("3_cmjr2")]
+transform = Transform3D(1, 3.3087225e-23, -4.2351647e-22, -5.9557004e-23, 1, 0, 4.2351647e-22, 0, 1, -0.014285714, 0.14649832, 0.10957989)
+
+[node name="Blood_Particles2" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="1" unique_id=1635534418 instance=ExtResource("3_cmjr2")]
+transform = Transform3D(1, 3.3087225e-23, -4.2351647e-22, -5.9557004e-23, 1, 0, 4.2351647e-22, 0, 1, 0.06545434, 0.173661, 0.06581634)
+emitting = false
+
+[node name="Blood_Particles3" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="2" unique_id=544483786 instance=ExtResource("3_cmjr2")]
+transform = Transform3D(1, 3.3087225e-23, -4.2351647e-22, -5.9557004e-23, 1, 0, 4.2351647e-22, 0, 1, 0.049848687, 0.11735606, 0.09249242)
+emitting = false
+
+[node name="Blood_Particles4" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="3" unique_id=1578689883 instance=ExtResource("3_cmjr2")]
+transform = Transform3D(1, 3.3087225e-23, -4.2351647e-22, -5.9557004e-23, 1, 0, 4.2351647e-22, 0, 1, 0.028571429, 0.08938599, 0.11143802)
+emitting = false
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="4" unique_id=1129807512]
 transform = Transform3D(-0.9659258, 0.008416183, 0.2586822, -0.016823146, 0.99531597, -0.0952005, -0.25827175, -0.09630847, -0.96125984, 0, 0.2, 0.1)
 light_energy = 0.0
 light_size = 0.2
@@ -220,10 +236,10 @@ light_bake_mode = 0
 shadow_enabled = true
 spot_range = 30.0
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="1" unique_id=1737566293]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="5" unique_id=1737566293]
 stream = ExtResource("2_lk6pk")
 
-[node name="OmniLight3D" type="OmniLight3D" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="2" unique_id=73002393]
+[node name="OmniLight3D" type="OmniLight3D" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="6" unique_id=73002393]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.15)
 light_energy = 0.0
 light_indirect_energy = 0.0
