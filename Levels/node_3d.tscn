@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bs46p4d31hkdc" path="res://Levels/node_3d.gd" id="1_06113"]
 [ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment.tscn" id="2_88f8e"]
 [ext_resource type="Script" uid="uid://dbp3side4hbn" path="res://Scripts/System_Raid.gd" id="2_cg0vg"]
+[ext_resource type="PackedScene" uid="uid://btququ5ofujoc" path="res://UI/show_fps.tscn" id="2_hyg67"]
 [ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="2_kh3w1"]
 [ext_resource type="LightmapGIData" uid="uid://c4g1ritt8eai2" path="res://Levels/Environments/node_3d.lmbake" id="2_r55in"]
 [ext_resource type="PackedScene" uid="uid://3tcx7s1g2ap6" path="res://Player/tp_player_3d.tscn" id="3_r55in"]
@@ -503,6 +504,8 @@ size = Vector2(400, 400)
 [node name="Node3D" type="Node3D" unique_id=1189904301]
 script = ExtResource("1_06113")
 
+[node name="Show_FPS" parent="." unique_id=624301901 instance=ExtResource("2_hyg67")]
+
 [node name="Environment" parent="." unique_id=291372822 instance=ExtResource("2_88f8e")]
 
 [node name="DirectionalLight3D2" parent="Environment" index="2" unique_id=47604472]
@@ -674,7 +677,7 @@ size = Vector3(0.1, 10, 0.1)
 [node name="TP-Player3D" parent="." unique_id=272946392 instance=ExtResource("3_r55in")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5.2)
 floor_constant_speed = false
-Player_Health = 100.0
+Player_Health = 40.0
 Can_Run = true
 Can_Use_Light = true
 Animation_Blend_Speed = 1.0

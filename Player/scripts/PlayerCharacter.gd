@@ -46,7 +46,7 @@ func Handle_Controller() -> void:
 
 func Handle_Animator() -> void:
 	Animation_Component.Animation_Blend_Speed = Animation_Blend_Speed
-	if Intro:
+	if Intro and not Debug_Mode:
 		Animation_Component.Intro()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
