@@ -18,7 +18,8 @@
 [ext_resource type="AudioStream" uid="uid://dsq42rrqa3ulo" path="res://Audio/Music/ambient/AmbientTest2.WAV" id="17_ehe13"]
 [ext_resource type="Material" uid="uid://b24kr425h1i46" path="res://Textures/Placeholders/PlaceHolder_material_2.tres" id="18_ehe13"]
 [ext_resource type="PackedScene" uid="uid://dxiku1su151hc" path="res://Player/Models/Placeholders/femaleplaceholder_chara.tscn" id="19_e2oj3"]
-[ext_resource type="PackedScene" uid="uid://lvxvb84rg5v4" path="res://Models/prefabs/props/seat_rows.tscn" id="19_n5bj0"]
+[ext_resource type="PackedScene" uid="uid://dts54h8j47gxx" path="res://Models/prefabs/props/seat_rows_3.tscn" id="19_qyihm"]
+[ext_resource type="PackedScene" uid="uid://ds6a2ut720ai1" path="res://Models/prefabs/props/seat_rows_2.tscn" id="20_hyg67"]
 [ext_resource type="PackedScene" uid="uid://d22xqy6iebij2" path="res://Models/prefabs/props/tv_screen.tscn" id="20_n5bj0"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_g6j08"]
@@ -808,6 +809,12 @@ script = ExtResource("11_e2oj3")
 [node name="Store_Basic" parent="Stores" unique_id=1896650149 instance=ExtResource("10_5emcc")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13, 0.1, -14.174)
 
+[node name="Store_Basic3" parent="Stores" unique_id=695033765 instance=ExtResource("10_5emcc")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13, 2.5, -17.674)
+
+[node name="Store_Basic23" parent="Stores" unique_id=1792068955 instance=ExtResource("10_5emcc")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, 2.5, -17.674)
+
 [node name="Store_Basic8" parent="Stores" unique_id=1981679511 instance=ExtResource("10_5emcc")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, 0.1, -14.174)
 
@@ -1075,47 +1082,47 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, -18.314)
 [node name="Seat Rows" type="Node3D" parent="." unique_id=1396566251]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 
-[node name="SeatRows" parent="Seat Rows" unique_id=374113060 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 11.5)
-
-[node name="SeatRows8" parent="Seat Rows" unique_id=422184893 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 11.5)
-
-[node name="SeatRows9" parent="Seat Rows" unique_id=521560319 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 11.5)
-
-[node name="SeatRows10" parent="Seat Rows" unique_id=28297810 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 11.5)
-
-[node name="SeatRows11" parent="Seat Rows" unique_id=1529755452 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, 11.5)
-
-[node name="SeatRows12" parent="Seat Rows" unique_id=616760538 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, 11.5)
-
-[node name="SeatRows13" parent="Seat Rows" unique_id=1205788810 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, 11.5)
-
-[node name="SeatRows14" parent="Seat Rows" unique_id=1175272656 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, 11.5)
-
-[node name="SeatRows2" parent="Seat Rows" unique_id=876420623 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 11.5)
-
-[node name="SeatRows3" parent="Seat Rows" unique_id=1998558154 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 11.5)
-
-[node name="SeatRows4" parent="Seat Rows" unique_id=400650348 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 11.5)
-
-[node name="SeatRows5" parent="Seat Rows" unique_id=1227465809 instance=ExtResource("19_n5bj0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 11.5)
-
-[node name="SeatRows6" parent="Seat Rows" unique_id=939237212 instance=ExtResource("19_n5bj0")]
+[node name="SeatRows7" parent="Seat Rows" unique_id=374113060 instance=ExtResource("19_qyihm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 11.5)
 
-[node name="SeatRows7" parent="Seat Rows" unique_id=1513468172 instance=ExtResource("19_n5bj0")]
+[node name="SeatRows15" parent="Seat Rows" unique_id=74655946 instance=ExtResource("20_hyg67")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 11.5)
+
+[node name="SeatRows17" parent="Seat Rows" unique_id=631465835 instance=ExtResource("19_qyihm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 11.5)
+
+[node name="SeatRows18" parent="Seat Rows" unique_id=228357121 instance=ExtResource("20_hyg67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 11.5)
+
+[node name="SeatRows19" parent="Seat Rows" unique_id=191555861 instance=ExtResource("19_qyihm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 11.5)
+
+[node name="SeatRows20" parent="Seat Rows" unique_id=28216478 instance=ExtResource("20_hyg67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 11.5)
+
+[node name="SeatRows16" parent="Seat Rows" unique_id=1374628374 instance=ExtResource("20_hyg67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 11.5)
+
+[node name="SeatRows21" parent="Seat Rows" unique_id=529020177 instance=ExtResource("19_qyihm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 11.5)
+
+[node name="SeatRows22" parent="Seat Rows" unique_id=1483972187 instance=ExtResource("20_hyg67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 11.5)
+
+[node name="SeatRows23" parent="Seat Rows" unique_id=1270356709 instance=ExtResource("19_qyihm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, 11.5)
+
+[node name="SeatRows24" parent="Seat Rows" unique_id=101746682 instance=ExtResource("20_hyg67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, 11.5)
+
+[node name="SeatRows25" parent="Seat Rows" unique_id=614729520 instance=ExtResource("19_qyihm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, 11.5)
+
+[node name="SeatRows26" parent="Seat Rows" unique_id=863401032 instance=ExtResource("20_hyg67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, 11.5)
+
+[node name="SeatRows27" parent="Seat Rows" unique_id=1076814459 instance=ExtResource("20_hyg67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 11.5)
 
 [node name="TV Screen" parent="." unique_id=977943840 instance=ExtResource("20_n5bj0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 2.2)

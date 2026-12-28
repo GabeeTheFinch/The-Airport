@@ -224,7 +224,7 @@ spot_range = 30.0
 stream = ExtResource("2_lk6pk")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="2" unique_id=73002393]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.15)
 light_energy = 0.0
 light_indirect_energy = 0.0
 light_specular = 0.0
