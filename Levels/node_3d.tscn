@@ -672,12 +672,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 4, 3)
 size = Vector3(0.1, 10, 0.1)
 
 [node name="TP-Player3D" parent="." unique_id=272946392 instance=ExtResource("3_r55in")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, -5.2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5.2)
 floor_constant_speed = false
 Player_Health = 100.0
 Can_Run = true
 Can_Use_Light = true
 Animation_Blend_Speed = 1.0
+Intro = true
 
 [node name="PowerController" parent="." unique_id=541232436 instance=ExtResource("5_yp8e6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -2)

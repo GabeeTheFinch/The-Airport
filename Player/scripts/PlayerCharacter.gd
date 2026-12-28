@@ -16,6 +16,7 @@ class_name PlayerCharacter extends CharacterBody3D
 @export var Animation_Blend_Speed : float = 0.5
 @export var Sping_Camera_Length : float = -0.9
 @export var Debug_Mode : bool = false
+@export var Intro : bool = false
 @export var Health_Component : HealthComponent
 @export var Controller_Component : ControllerComponent
 @export var Animation_Component : AnimationComponent
@@ -45,6 +46,8 @@ func Handle_Controller() -> void:
 
 func Handle_Animator() -> void:
 	Animation_Component.Animation_Blend_Speed = Animation_Blend_Speed
+	if Intro:
+		Animation_Component.Intro()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
