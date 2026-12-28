@@ -15,7 +15,7 @@ signal Healed(HealAmount)
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Health = Health
-	bake_rest_positions_to_custom0(Entity_Model)
+	#bake_rest_positions_to_custom0(Entity_Model)
 	pass # Replace with function body.
 
 
@@ -26,7 +26,7 @@ func _process(delta: float) -> void:
 func Set_Blood_Coverage(value) -> void:
 	var ChangedAmount = 1 - (value / 100)
 	if Entity_Model:
-		Entity_Model.get_surface_override_material(0).get_next_pass().set_shader_parameter("blood_amount", clamp(ChangedAmount, 0, 1))
+		Entity_Model.get_surface_override_material(0).get_next_pass().set_shader_parameter("blood_amount", clamp(ChangedAmount, 0, 0.9))
 		print("blooding")
 
 func Damage(value) -> void:
