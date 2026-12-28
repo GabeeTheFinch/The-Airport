@@ -37,6 +37,7 @@ buses/default_bus_layout="res://Audio/Bus/default_bus_layout.tres"
 
 GlobalSettings="*res://Scripts/global_settings.gd"
 Save="*res://Scripts/save.gd"
+InterfaceComponent="*uid://bfgx2gtqqtign"
 
 [display]
 

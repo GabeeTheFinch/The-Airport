@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bfgx2gtqqtign"]
+
+[ext_resource type="Script" uid="uid://dkja14ir5wfpf" path="res://Scripts/InterfaceComponent.gd" id="1_7n5i3"]
+
+[node name="InterfaceComponent" type="Control" unique_id=1171351070 node_paths=PackedStringArray("BlackScreen", "FpsLabel")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_7n5i3")
+BlackScreen = NodePath("BlackScreen")
+FpsLabel = NodePath("FPSLabel")
+
+[node name="BlackScreen" type="ColorRect" parent="." unique_id=751969735]
+process_mode = 3
+modulate = Color(1, 1, 1, 0)
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="FPSLabel" type="Label" parent="." unique_id=1537666067]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -92.0
+offset_top = 18.0
+offset_right = -22.0
+offset_bottom = 73.0
+grow_horizontal = 0
+horizontal_alignment = 2

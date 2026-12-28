@@ -3,18 +3,16 @@
 [ext_resource type="PackedScene" uid="uid://qaadlrolvl8u" path="res://Player/Models/Placeholders/ual_1_standard.tscn" id="1_evukk"]
 [ext_resource type="Script" uid="uid://cvqnqv0mt4adw" path="res://Player/scripts/PlayerCharacter.gd" id="1_svflk"]
 [ext_resource type="Script" uid="uid://boekiy3i0at58" path="res://Player/scripts/ControllerComponent.gd" id="3_bquxj"]
-[ext_resource type="Script" uid="uid://dp5c6x5w2vhqj" path="res://Player/scripts/HealthComponent.gd" id="4_svflk"]
+[ext_resource type="Script" uid="uid://dp5c6x5w2vhqj" path="res://Scripts/HealthComponent.gd" id="4_svflk"]
 [ext_resource type="Shader" uid="uid://bgthg78vhdom" path="res://shaders/BloodEffect.gdshader" id="5_ay2yp"]
-[ext_resource type="Script" uid="uid://cq05bumhsv4tb" path="res://Player/scripts/AnimationComponent.gd" id="6_jy18y"]
+[ext_resource type="Script" uid="uid://cq05bumhsv4tb" path="res://Scripts/AnimationComponent.gd" id="6_jy18y"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_bquxj"]
 render_priority = 0
 shader = ExtResource("5_ay2yp")
 shader_parameter/blood_color = Color(0.35, 0.01, 0.01, 1)
 shader_parameter/blood_amount = 1.0
-shader_parameter/splatter_scale = 25.0
 shader_parameter/edge_softness = 0.08
-shader_parameter/move_speed = 1.0
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fh5ko"]
 radius = 0.1
@@ -134,9 +132,6 @@ _data = {
 &"RESET": SubResource("Animation_ay2yp")
 }
 
-[sub_resource type="QuadMesh" id="QuadMesh_o27dp"]
-size = Vector2(10, 10)
-
 [node name="TP-Player3D" type="CharacterBody3D" unique_id=272946392 node_paths=PackedStringArray("Health_Component", "Controller_Component", "Animation_Component")]
 collision_layer = 4
 collision_mask = 3
@@ -146,6 +141,16 @@ Debug_Mode = true
 Health_Component = NodePath("HealthComponent")
 Controller_Component = NodePath("ControllerComponent")
 Animation_Component = NodePath("AnimationComponent")
+
+[node name="AnimationComponent" type="Node" parent="." unique_id=242474710 node_paths=PackedStringArray("Animator", "Animator2", "AnimatorTree", "CharacterModel", "Camera", "LookAt3D")]
+script = ExtResource("6_jy18y")
+Animator = NodePath("../UAL1_Standard/AnimationPlayer")
+Animator2 = NodePath("../AnimationPlayer")
+AnimatorTree = NodePath("../AnimationTree")
+CharacterModel = NodePath("../UAL1_Standard")
+Camera = NodePath("../CameraPivot/SpringArm3D/Camera3D")
+LookAt3D = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/LookAtModifier3D")
+metadata/_custom_type_script = "uid://cq05bumhsv4tb"
 
 [node name="HealthComponent" type="Node" parent="." unique_id=9870139 node_paths=PackedStringArray("Entity_Model", "BloodParticle1", "BloodParticle2", "BloodParticle3", "BloodParticle4")]
 script = ExtResource("4_svflk")
@@ -176,15 +181,6 @@ transform = Transform3D(0.8500002, 0, 0, 0, 0.8500002, 0, 0, 0, 0.8500002, 0, 0.
 shape = SubResource("CapsuleShape3D_fh5ko")
 
 [node name="UAL1_Standard" parent="." unique_id=1435082512 instance=ExtResource("1_evukk")]
-
-[node name="AnimationComponent" type="Node" parent="." unique_id=242474710 node_paths=PackedStringArray("Animator", "Animator2", "AnimatorTree", "Camera", "LookAt3D")]
-script = ExtResource("6_jy18y")
-Animator = NodePath("../UAL1_Standard/AnimationPlayer")
-Animator2 = NodePath("../AnimationPlayer")
-AnimatorTree = NodePath("../AnimationTree")
-Camera = NodePath("../CameraPivot/SpringArm3D/Camera3D")
-LookAt3D = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/LookAtModifier3D")
-metadata/_custom_type_script = "uid://cq05bumhsv4tb"
 
 [node name="CameraPivot" type="Node3D" parent="." unique_id=489338434]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1008437, 0)
@@ -248,8 +244,3 @@ anim_player = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/AnimationPlaye
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2104157655]
 libraries/ = SubResource("AnimationLibrary_ay2yp")
 speed_scale = 0.4
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1789968238]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
-visible = false
-mesh = SubResource("QuadMesh_o27dp")

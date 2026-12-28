@@ -5,7 +5,10 @@ extends Control
 @export var CreditsMenu: Node
 @onready var Clicked := $ButtonClick
 @onready var Animator := $AnimationTree
-
+@export var Debug_Mode: bool = false :
+	set(value):
+		Debug_Mode = value
+		InterfaceComponent.Debug_Mode = Debug_Mode
 
 func ClearAll():
 	SettingsMenu.visible = false

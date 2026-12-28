@@ -3,10 +3,12 @@ extends Node3D
 @onready var LightsAndSoundsNode: Node3D = $LightsAndSounds
 @onready var GoodSound: AudioStreamPlayer3D = $PowerController/ButtonActivationTest
 @onready var BadSound: AudioStreamPlayer3D = $PowerController/BadSound
+@export var Debug_Mode : bool = false
 var PowerIsOn: bool = true
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	Interface_Component.Debug_Mode = Debug_Mode
 	TurnOff()
 	pass # Replace with function body.
 

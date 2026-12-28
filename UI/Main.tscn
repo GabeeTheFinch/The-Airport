@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://cchf6ud5gbnkl" path="res://UI/credits.tscn" id="2_1t85u"]
 [ext_resource type="PackedScene" uid="uid://blx87g430xaad" path="res://UI/start_menu.tscn" id="2_81h23"]
 [ext_resource type="PackedScene" uid="uid://dfykr6801pkg3" path="res://UI/settings.tscn" id="3_bhdl8"]
-[ext_resource type="PackedScene" uid="uid://btququ5ofujoc" path="res://UI/show_fps.tscn" id="4_jlloi"]
 [ext_resource type="AudioStream" uid="uid://emj3gtccptvc" path="res://Audio/Music/BaseMusic.mp3" id="5_oplbl"]
 [ext_resource type="Environment" uid="uid://dk2ck6n8ed5vv" path="res://Levels/Environments/Base_environment.tres" id="5_viwiq"]
 [ext_resource type="AudioStream" uid="uid://cf8cwl6hcnbjg" path="res://Audio/Interfaces/BadSound.WAV" id="6_v7mu5"]
@@ -563,6 +562,7 @@ script = ExtResource("1_uqoe6")
 StartMenu = NodePath("MarginContainer/Start Menu")
 SettingsMenu = NodePath("MarginContainer/Settings")
 CreditsMenu = NodePath("MarginContainer/Credits")
+Debug_Mode = true
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1565561076]
 layout_mode = 1
@@ -610,9 +610,10 @@ theme_override_styles/pressed = SubResource("StyleBoxLine_vuf2d")
 theme_override_styles/hover = SubResource("StyleBoxLine_erwij")
 text = "Credits"
 
-[node name="Start Menu" parent="MarginContainer" unique_id=1873106219 instance=ExtResource("2_81h23")]
+[node name="Start Menu" parent="MarginContainer" unique_id=1873106219 node_paths=PackedStringArray("ButtonClick") instance=ExtResource("2_81h23")]
 visible = false
 layout_mode = 2
+ButtonClick = NodePath("../../ButtonClick")
 
 [node name="Credits" parent="MarginContainer" unique_id=1001380966 instance=ExtResource("2_1t85u")]
 visible = false
@@ -622,9 +623,6 @@ layout_mode = 2
 visible = false
 layout_mode = 2
 world_environment = NodePath("../../WorldEnvironment")
-
-[node name="Show_FPS" parent="MarginContainer" unique_id=104727486 instance=ExtResource("4_jlloi")]
-layout_mode = 2
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=625774846]
 z_index = -1
@@ -643,7 +641,7 @@ size = Vector2i(1152, 648)
 render_target_update_mode = 4
 
 [node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport" unique_id=265569778]
-transform = Transform3D(0.96592605, -0.05381158, -0.25316286, 0, 0.978148, -0.20791216, 0.25881872, 0.20082784, 0.944818, 30, 1, 10)
+transform = Transform3D(0.96592593, -0.05381158, -0.25316286, 0, 0.978148, -0.20791216, 0.2588187, 0.20082784, 0.944818, 30, 1, 10)
 attributes = SubResource("CameraAttributesPractical_47vxm")
 current = true
 fov = 50.0
@@ -697,14 +695,12 @@ light_data = ExtResource("10_3unob")
 
 [node name="Spotlight_Broken" parent="Node3D/LightsAndSounds" unique_id=1246261875 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.5, -2.100009)
-light_bake_mode = 0
 shadow_enabled = true
 MAX_ON_TIME = 10.0
 MIN_ON_TIME = 1.0
 
 [node name="Spotlight_Broken8" parent="Node3D/LightsAndSounds" unique_id=334649805 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.800507, -6.9000087)
-light_bake_mode = 0
 shadow_enabled = true
 spot_range = 15.0
 spot_angle = 70.0
@@ -713,12 +709,10 @@ MIN_ON_TIME = 1.0
 
 [node name="OmniLight3D" parent="Node3D/LightsAndSounds/Spotlight_Broken8" index="0" unique_id=26591778]
 light_volumetric_fog_energy = 0.0
-light_bake_mode = 0
 omni_range = 10.0
 
 [node name="Spotlight_Broken11" parent="Node3D/LightsAndSounds" unique_id=704066431 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -20, 5.800507, -6.9000087)
-light_bake_mode = 0
 shadow_enabled = true
 spot_range = 15.0
 spot_angle = 70.0
@@ -727,12 +721,10 @@ MIN_ON_TIME = 1.0
 
 [node name="OmniLight3D" parent="Node3D/LightsAndSounds/Spotlight_Broken11" index="0" unique_id=26591778]
 light_volumetric_fog_energy = 0.0
-light_bake_mode = 0
 omni_range = 10.0
 
 [node name="Spotlight_Broken12" parent="Node3D/LightsAndSounds" unique_id=1674624297 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -40, 5.800507, -6.9000087)
-light_bake_mode = 0
 shadow_enabled = true
 spot_range = 15.0
 spot_angle = 70.0
@@ -741,12 +733,10 @@ MIN_ON_TIME = 1.0
 
 [node name="OmniLight3D" parent="Node3D/LightsAndSounds/Spotlight_Broken12" index="0" unique_id=26591778]
 light_volumetric_fog_energy = 0.0
-light_bake_mode = 0
 omni_range = 10.0
 
 [node name="Spotlight_Broken9" parent="Node3D/LightsAndSounds" unique_id=634451829 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 20, 5.800507, -6.9000087)
-light_bake_mode = 0
 shadow_enabled = true
 spot_range = 15.0
 spot_angle = 70.0
@@ -755,12 +745,10 @@ MIN_ON_TIME = 1.0
 
 [node name="OmniLight3D" parent="Node3D/LightsAndSounds/Spotlight_Broken9" index="0" unique_id=26591778]
 light_volumetric_fog_energy = 0.0
-light_bake_mode = 0
 omni_range = 10.0
 
 [node name="Spotlight_Broken10" parent="Node3D/LightsAndSounds" unique_id=738547116 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 40, 5.800507, -6.9000087)
-light_bake_mode = 0
 shadow_enabled = true
 spot_range = 15.0
 spot_angle = 70.0
@@ -769,42 +757,35 @@ MIN_ON_TIME = 1.0
 
 [node name="OmniLight3D" parent="Node3D/LightsAndSounds/Spotlight_Broken10" index="0" unique_id=26591778]
 light_volumetric_fog_energy = 0.0
-light_bake_mode = 0
 omni_range = 10.0
 
 [node name="Spotlight_Broken7" parent="Node3D/LightsAndSounds" unique_id=1224644634 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.5, 20.89999)
-light_bake_mode = 0
 shadow_enabled = true
 MAX_ON_TIME = 40.0
 MIN_ON_TIME = 10.0
 
 [node name="Spotlight_Broken2" parent="Node3D/LightsAndSounds" unique_id=224031493 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.5, 2.1132264)
-light_bake_mode = 0
 shadow_enabled = true
 
 [node name="Spotlight_Broken3" parent="Node3D/LightsAndSounds" unique_id=958469517 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -19, 3.5, -2.1)
-light_bake_mode = 0
 shadow_enabled = true
 IsBroken = true
 
 [node name="Spotlight_Broken4" parent="Node3D/LightsAndSounds" unique_id=1609506866 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -18.947592, 3.5, 2.1132264)
-light_bake_mode = 0
 shadow_enabled = true
 IsBroken = true
 
 [node name="Spotlight_Broken5" parent="Node3D/LightsAndSounds" unique_id=1435078105 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 19.052408, 3.5, -2.100009)
-light_bake_mode = 0
 shadow_enabled = true
 IsBroken = true
 
 [node name="Spotlight_Broken6" parent="Node3D/LightsAndSounds" unique_id=206947535 instance=ExtResource("8_0bmjj")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 19.052408, 3.5, 2.1132264)
-light_bake_mode = 0
 shadow_enabled = true
 IsBroken = true
 
