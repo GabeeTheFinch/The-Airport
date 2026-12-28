@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://bkr1sdyy6js2o"]
 
-[ext_resource type="Script" uid="uid://bs46p4d31hkdc" path="res://Levels/node_3d.gd" id="1_06113"]
+[ext_resource type="Script" uid="uid://bs46p4d31hkdc" path="res://Levels/Scripts/node_3d.gd" id="1_06113"]
 [ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment.tscn" id="2_88f8e"]
 [ext_resource type="Script" uid="uid://dbp3side4hbn" path="res://Scripts/System_Raid.gd" id="2_cg0vg"]
 [ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="2_kh3w1"]
@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://cit7yv7o753xh" path="res://Models/interactables/power_controller.tscn" id="5_yp8e6"]
 [ext_resource type="AudioStream" uid="uid://cf8cwl6hcnbjg" path="res://Audio/Interfaces/BadSound.WAV" id="6_bn8r8"]
 [ext_resource type="PackedScene" uid="uid://dmlnauwbupyco" path="res://Models/prefabs/Stores/store_basic.tscn" id="10_5emcc"]
-[ext_resource type="Script" uid="uid://yb2l61tb8i8d" path="res://Levels/base_music.gd" id="11_e2oj3"]
+[ext_resource type="Script" uid="uid://yb2l61tb8i8d" path="res://Scripts/base_music.gd" id="11_e2oj3"]
 [ext_resource type="PackedScene" uid="uid://dnc58yl4jtn4j" path="res://Models/prefabs/Stores/store_basic_square.tscn" id="11_mtdkg"]
 [ext_resource type="AudioStream" uid="uid://dujakjr1cggkt" path="res://Audio/Music/ambient/TheBigTimorian.WAV" id="15_p7u7d"]
 [ext_resource type="AudioStream" uid="uid://cbiwefo6c5g" path="res://Audio/Music/Intro.WAV" id="16_3m5m2"]
