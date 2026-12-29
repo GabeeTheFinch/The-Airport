@@ -3,8 +3,8 @@
 [ext_resource type="Material" uid="uid://1dh5fsbcec5" path="res://Materials/Glass_3d.tres" id="1_l0dvp"]
 [ext_resource type="PackedScene" uid="uid://btsarlqpqa5gx" path="res://Models/Doors/door_sliding.tscn" id="2_mogl8"]
 [ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="3_iyol1"]
-[ext_resource type="PackedScene" uid="uid://c0il605timhn0" path="res://Models/prefabs/props/store_storage_3.tscn" id="4_gsmrs"]
-[ext_resource type="PackedScene" uid="uid://c5d65btbk3n26" path="res://Models/prefabs/props/store_storage_1.tscn" id="5_0mfxm"]
+[ext_resource type="PackedScene" uid="uid://c0il605timhn0" path="res://Models/prefabs/props/storage/store_storage_3.tscn" id="4_gsmrs"]
+[ext_resource type="PackedScene" uid="uid://c5d65btbk3n26" path="res://Models/prefabs/props/storage/store_storage_1.tscn" id="5_0mfxm"]
 
 [node name="Store_Basic" type="Node3D" unique_id=1896650149]
 

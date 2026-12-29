@@ -13,7 +13,7 @@
 [ext_resource type="LightmapGIData" uid="uid://c4g1ritt8eai2" path="res://Levels/Environments/node_3d.lmbake" id="10_3unob"]
 [ext_resource type="PackedScene" uid="uid://dmlnauwbupyco" path="res://Models/prefabs/Stores/store_basic.tscn" id="15_f5a2h"]
 [ext_resource type="PackedScene" uid="uid://dnc58yl4jtn4j" path="res://Models/prefabs/Stores/store_basic_square.tscn" id="16_274bp"]
-[ext_resource type="PackedScene" uid="uid://dak85meuwjo2l" path="res://Models/prefabs/props/seat.tscn" id="17_x806m"]
+[ext_resource type="PackedScene" uid="uid://dak85meuwjo2l" path="res://Models/prefabs/props/seats/seat.tscn" id="17_x806m"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_31o51"]
 

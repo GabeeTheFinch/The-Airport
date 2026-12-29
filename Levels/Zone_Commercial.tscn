@@ -1,3 +1,70 @@
 [gd_scene format=3 uid="uid://6g33h5mpja4e"]
 
-[node name="Zone_Commercial" type="Node3D" unique_id=651899213]
+[ext_resource type="PackedScene" uid="uid://3tcx7s1g2ap6" path="res://Player/tp_player_3d.tscn" id="1_7lh8d"]
+[ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="2_edq45"]
+[ext_resource type="PackedScene" uid="uid://cnasgip3v723u" path="res://Levels/Environments/environment_Inside.tscn" id="3_pxr0r"]
+[ext_resource type="PackedScene" uid="uid://ikkmopb2ioqp" path="res://Models/prefabs/Stores/store_large_square.tscn" id="4_1g1n5"]
+[ext_resource type="PackedScene" uid="uid://b3oei4co1ljy3" path="res://Models/prefabs/Stores/store_large_square_corner.tscn" id="5_qk12u"]
+[ext_resource type="PackedScene" uid="uid://dmlnauwbupyco" path="res://Models/prefabs/Stores/store_basic.tscn" id="6_edq45"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_l0dvp"]
+size = Vector2(50, 50)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_8ejrv"]
+data = PackedVector3Array(25, 0, 25, -25, 0, 25, 25, 0, -25, -25, 0, 25, -25, 0, -25, 25, 0, -25)
+
+[node name="Zone_Commercial" type="Node3D" unique_id=1552441397]
+
+[node name="Environment_Inside" parent="." unique_id=291372822 instance=ExtResource("3_pxr0r")]
+
+[node name="DirectionalLight3D2" parent="Environment_Inside" index="1" unique_id=47604472]
+visible = false
+
+[node name="TP-Player3D" parent="." unique_id=272946392 instance=ExtResource("1_7lh8d")]
+Can_Run = true
+Can_Use_Light = true
+
+[node name="Spotlight_Broken" parent="." unique_id=2100101040 instance=ExtResource("2_edq45")]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.4, 0)
+
+[node name="Spotlight_Broken2" parent="." unique_id=300287327 instance=ExtResource("2_edq45")]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.4, -12)
+
+[node name="Spotlight_Broken3" parent="." unique_id=1908297876 instance=ExtResource("2_edq45")]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.4, 12)
+
+[node name="Store_Basic" parent="." unique_id=1896650149 instance=ExtResource("4_1g1n5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 0)
+
+[node name="Store_Basic2" parent="." unique_id=1409232673 instance=ExtResource("4_1g1n5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -12)
+
+[node name="Store_Basic5" parent="." unique_id=367258577 instance=ExtResource("4_1g1n5")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -22.400002, 0, -12.4)
+
+[node name="Store_Basic6" parent="." unique_id=1985889167 instance=ExtResource("4_1g1n5")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -10.000002, 0, 9.536743e-07)
+
+[node name="Store_Basic7" parent="." unique_id=1277675881 instance=ExtResource("4_1g1n5")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -10, 0, 12)
+
+[node name="Store_Basic3" parent="." unique_id=657546575 instance=ExtResource("4_1g1n5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 12)
+
+[node name="Store_Basic4" parent="." unique_id=1289453414 instance=ExtResource("5_qk12u")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -10, 0, -12)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=719510388]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=14076252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+mesh = SubResource("PlaneMesh_l0dvp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=862893812]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+shape = SubResource("ConcavePolygonShape3D_8ejrv")
+
+[node name="Store_Basic8" parent="." unique_id=463503429 instance=ExtResource("6_edq45")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.900001, 0, 24)
+
+[editable path="Environment_Inside"]
