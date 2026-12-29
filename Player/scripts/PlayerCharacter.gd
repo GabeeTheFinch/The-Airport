@@ -17,7 +17,7 @@ class_name PlayerCharacter extends CharacterBody3D
 @export var Sping_Camera_Length : float = -0.9
 @export var Debug_Mode : bool = false
 @export var Intro : bool = false
-@export var Health_Component : HealthComponent
+@export var Health_Component : HealthPlayerComponent
 @export var Controller_Component : ControllerComponent
 @export var Animation_Component : AnimationComponent
 

@@ -3,15 +3,15 @@
 [ext_resource type="PackedScene" uid="uid://qaadlrolvl8u" path="res://Player/Models/Placeholders/ual_1_standard.tscn" id="1_evukk"]
 [ext_resource type="Script" uid="uid://cvqnqv0mt4adw" path="res://Player/scripts/PlayerCharacter.gd" id="1_svflk"]
 [ext_resource type="Script" uid="uid://boekiy3i0at58" path="res://Player/scripts/ControllerComponent.gd" id="3_bquxj"]
-[ext_resource type="Script" uid="uid://dp5c6x5w2vhqj" path="res://Scripts/HealthComponent.gd" id="4_svflk"]
+[ext_resource type="Script" uid="uid://cfeelcf22t4li" path="res://Player/scripts/HealthPlayerComponent.gd" id="3_svflk"]
 [ext_resource type="Shader" uid="uid://bgthg78vhdom" path="res://shaders/BloodEffect.gdshader" id="5_ay2yp"]
 [ext_resource type="Script" uid="uid://cq05bumhsv4tb" path="res://Scripts/AnimationComponent.gd" id="6_jy18y"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_bquxj"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_d7dne"]
 render_priority = 0
 shader = ExtResource("5_ay2yp")
 shader_parameter/blood_color = Color(0.35, 0.01, 0.01, 1)
-shader_parameter/blood_amount = 1.0
+shader_parameter/blood_amount = 0.0
 shader_parameter/edge_softness = 0.08
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fh5ko"]
@@ -138,7 +138,7 @@ collision_mask = 3
 floor_constant_speed = true
 script = ExtResource("1_svflk")
 Debug_Mode = true
-Health_Component = NodePath("HealthComponent")
+Health_Component = NodePath("HealthPlayerComponent")
 Controller_Component = NodePath("ControllerComponent")
 Animation_Component = NodePath("AnimationComponent")
 
@@ -176,15 +176,15 @@ Camera = NodePath("../CameraPivot/SpringArm3D/Camera3D")
 LookAt3D = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/LookAtModifier3D")
 metadata/_custom_type_script = "uid://cq05bumhsv4tb"
 
-[node name="HealthComponent" type="Node" parent="." unique_id=9870139 node_paths=PackedStringArray("Entity_Model", "BloodParticle1", "BloodParticle2", "BloodParticle3", "BloodParticle4")]
-script = ExtResource("4_svflk")
+[node name="HealthPlayerComponent" type="Node" parent="." unique_id=1376026530 node_paths=PackedStringArray("Entity_Model", "BloodParticle1", "BloodParticle2", "BloodParticle3", "BloodParticle4")]
+script = ExtResource("3_svflk")
 Entity_Model = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/Mannequin")
-BloodShader = SubResource("ShaderMaterial_bquxj")
+BloodShader = SubResource("ShaderMaterial_d7dne")
 BloodParticle1 = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/Blood_Particles")
 BloodParticle2 = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/Blood_Particles2")
 BloodParticle3 = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/Blood_Particles3")
 BloodParticle4 = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/Blood_Particles4")
-metadata/_custom_type_script = "uid://dp5c6x5w2vhqj"
+metadata/_custom_type_script = "uid://cfeelcf22t4li"
 
 [node name="ControllerComponent" type="Node" parent="." unique_id=1658201158 node_paths=PackedStringArray("Character", "CharacterModel", "Flashlight", "Flashlight_Indirect", "Flashlight_audio", "Animation_Component", "Health_Component", "SpringCamera", "Camera", "CameraPivot")]
 script = ExtResource("3_bquxj")
@@ -194,7 +194,7 @@ Flashlight = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3
 Flashlight_Indirect = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/OmniLight3D")
 Flashlight_audio = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/AudioStreamPlayer3D")
 Animation_Component = NodePath("../AnimationComponent")
-Health_Component = NodePath("../HealthComponent")
+Health_Component = NodePath("")
 SpringCamera = NodePath("../CameraPivot/SpringArm3D")
 Camera = NodePath("../CameraPivot/SpringArm3D/Camera3D")
 CameraPivot = NodePath("../CameraPivot")
@@ -244,3 +244,5 @@ anim_player = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/AnimationPlaye
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2104157655]
 libraries/ = SubResource("AnimationLibrary_ay2yp")
 speed_scale = 0.4
+
+[editable path="UAL1_Standard"]

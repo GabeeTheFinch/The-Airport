@@ -1,27 +1,27 @@
 [gd_scene format=4 uid="uid://bkr1sdyy6js2o"]
 
-[ext_resource type="Script" uid="uid://bs46p4d31hkdc" path="res://Levels/Scripts/node_3d.gd" id="1_06113"]
-[ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment_Outside.tscn" id="2_88f8e"]
-[ext_resource type="Script" uid="uid://dbp3side4hbn" path="res://Scripts/System_Raid.gd" id="2_cg0vg"]
-[ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="2_kh3w1"]
-[ext_resource type="LightmapGIData" uid="uid://c4g1ritt8eai2" path="res://Levels/Environments/node_3d.lmbake" id="2_r55in"]
-[ext_resource type="PackedScene" uid="uid://3tcx7s1g2ap6" path="res://Player/tp_player_3d.tscn" id="3_r55in"]
-[ext_resource type="AudioStream" uid="uid://emj3gtccptvc" path="res://Audio/Music/BaseMusic.mp3" id="5_06113"]
-[ext_resource type="AudioStream" uid="uid://kvmw1y7a8f8a" path="res://Audio/Interfaces/ButtonActivationTest.WAV" id="5_knnkr"]
-[ext_resource type="PackedScene" uid="uid://cit7yv7o753xh" path="res://Models/interactables/power_controller.tscn" id="5_yp8e6"]
-[ext_resource type="AudioStream" uid="uid://cf8cwl6hcnbjg" path="res://Audio/Interfaces/BadSound.WAV" id="6_bn8r8"]
-[ext_resource type="PackedScene" uid="uid://dmlnauwbupyco" path="res://Models/prefabs/Stores/store_basic.tscn" id="10_5emcc"]
-[ext_resource type="Script" uid="uid://yb2l61tb8i8d" path="res://Scripts/base_music.gd" id="11_e2oj3"]
-[ext_resource type="PackedScene" uid="uid://dnc58yl4jtn4j" path="res://Models/prefabs/Stores/store_basic_square.tscn" id="11_mtdkg"]
-[ext_resource type="AudioStream" uid="uid://dujakjr1cggkt" path="res://Audio/Music/ambient/TheBigTimorian.WAV" id="15_p7u7d"]
-[ext_resource type="AudioStream" uid="uid://cbiwefo6c5g" path="res://Audio/Music/Intro.WAV" id="16_3m5m2"]
-[ext_resource type="AudioStream" uid="uid://dsq42rrqa3ulo" path="res://Audio/Music/ambient/AmbientTest2.WAV" id="17_ehe13"]
-[ext_resource type="Material" uid="uid://b24kr425h1i46" path="res://Textures/Placeholders/PlaceHolder_material_2.tres" id="18_ehe13"]
-[ext_resource type="PackedScene" uid="uid://dxiku1su151hc" path="res://Player/Models/Placeholders/femaleplaceholder_chara.tscn" id="19_e2oj3"]
-[ext_resource type="PackedScene" uid="uid://dts54h8j47gxx" path="res://Models/prefabs/props/seat_rows_3.tscn" id="19_qyihm"]
-[ext_resource type="PackedScene" uid="uid://ds6a2ut720ai1" path="res://Models/prefabs/props/seat_rows_2.tscn" id="20_hyg67"]
-[ext_resource type="PackedScene" uid="uid://d22xqy6iebij2" path="res://Models/prefabs/props/tv_screen.tscn" id="20_n5bj0"]
-[ext_resource type="PackedScene" uid="uid://cjp2l7fvrv5hr" path="res://Materials/blood_decal.tscn" id="22_hyg67"]
+[ext_resource type="Script" uid="uid://bs46p4d31hkdc" path="res://Levels/Scripts/node_3d.gd" id="1_0xm8w"]
+[ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment_Outside.tscn" id="2_n5ngo"]
+[ext_resource type="Script" uid="uid://dbp3side4hbn" path="res://Scripts/System_Raid.gd" id="3_wrt0n"]
+[ext_resource type="LightmapGIData" uid="uid://c4g1ritt8eai2" path="res://Levels/Environments/node_3d.lmbake" id="4_4xxhd"]
+[ext_resource type="PackedScene" uid="uid://3tcx7s1g2ap6" path="res://Player/tp_player_3d.tscn" id="5_553av"]
+[ext_resource type="PackedScene" uid="uid://cit7yv7o753xh" path="res://Models/interactables/power_controller.tscn" id="6_i20g4"]
+[ext_resource type="AudioStream" uid="uid://kvmw1y7a8f8a" path="res://Audio/Interfaces/ButtonActivationTest.WAV" id="7_0u30d"]
+[ext_resource type="AudioStream" uid="uid://cf8cwl6hcnbjg" path="res://Audio/Interfaces/BadSound.WAV" id="8_e5edu"]
+[ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="9_nqcep"]
+[ext_resource type="AudioStream" uid="uid://emj3gtccptvc" path="res://Audio/Music/BaseMusic.mp3" id="10_br0ur"]
+[ext_resource type="Script" uid="uid://yb2l61tb8i8d" path="res://Scripts/base_music.gd" id="11_u1ip7"]
+[ext_resource type="PackedScene" uid="uid://dmlnauwbupyco" path="res://Models/prefabs/Stores/store_basic.tscn" id="12_dvqgi"]
+[ext_resource type="PackedScene" uid="uid://dnc58yl4jtn4j" path="res://Models/prefabs/Stores/store_basic_square.tscn" id="13_slomp"]
+[ext_resource type="AudioStream" uid="uid://dujakjr1cggkt" path="res://Audio/Music/ambient/TheBigTimorian.WAV" id="14_sp7ko"]
+[ext_resource type="AudioStream" uid="uid://cbiwefo6c5g" path="res://Audio/Music/Intro.WAV" id="15_pdld6"]
+[ext_resource type="AudioStream" uid="uid://dsq42rrqa3ulo" path="res://Audio/Music/ambient/AmbientTest2.WAV" id="16_8lton"]
+[ext_resource type="Material" uid="uid://b24kr425h1i46" path="res://Textures/Placeholders/PlaceHolder_material_2.tres" id="17_u4r1a"]
+[ext_resource type="PackedScene" uid="uid://dxiku1su151hc" path="res://Player/Models/Placeholders/femaleplaceholder_chara.tscn" id="18_0ond0"]
+[ext_resource type="PackedScene" uid="uid://dts54h8j47gxx" path="res://Models/prefabs/props/seat_rows_3.tscn" id="19_s108q"]
+[ext_resource type="PackedScene" uid="uid://ds6a2ut720ai1" path="res://Models/prefabs/props/seat_rows_2.tscn" id="20_vmmh6"]
+[ext_resource type="PackedScene" uid="uid://d22xqy6iebij2" path="res://Models/prefabs/props/tv_screen.tscn" id="21_dgw0h"]
+[ext_resource type="PackedScene" uid="uid://cjp2l7fvrv5hr" path="res://Materials/blood_decal.tscn" id="22_5u2im"]
 
 [sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_cg0vg"]
 
@@ -504,9 +504,9 @@ _surfaces = [{
 size = Vector2(400, 400)
 
 [node name="Zone_Entrance" type="Node3D" unique_id=1189904301]
-script = ExtResource("1_06113")
+script = ExtResource("1_0xm8w")
 
-[node name="Environment" parent="." unique_id=291372822 instance=ExtResource("2_88f8e")]
+[node name="Environment" parent="." unique_id=291372822 instance=ExtResource("2_n5ngo")]
 
 [node name="WorldEnvironment" parent="Environment" index="0" unique_id=1681943689]
 camera_attributes = SubResource("CameraAttributesPractical_cg0vg")
@@ -516,7 +516,7 @@ visible = false
 light_energy = 0.4
 
 [node name="System_Raid" type="Node" parent="." unique_id=35761809]
-script = ExtResource("2_cg0vg")
+script = ExtResource("3_wrt0n")
 metadata/_custom_type_script = "uid://dbp3side4hbn"
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=275995734]
@@ -526,7 +526,7 @@ bounce_indirect_energy = 2.0
 directional = true
 specular_intensity = 1.0
 interior = true
-light_data = ExtResource("2_r55in")
+light_data = ExtResource("4_4xxhd")
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1625507883]
 
@@ -677,7 +677,7 @@ size = Vector3(0.1, 10, 0.1)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 4, 3)
 size = Vector3(0.1, 10, 0.1)
 
-[node name="TP-Player3D" parent="." unique_id=272946392 instance=ExtResource("3_r55in")]
+[node name="TP-Player3D" parent="." unique_id=272946392 instance=ExtResource("5_553av")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0, -15.2)
 floor_constant_speed = false
 Player_Health = 40.0
@@ -687,30 +687,30 @@ Animation_Blend_Speed = 1.0
 Debug_Mode = false
 Intro = true
 
-[node name="PowerController" parent="." unique_id=541232436 instance=ExtResource("5_yp8e6")]
+[node name="PowerController" parent="." unique_id=541232436 instance=ExtResource("6_i20g4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -2)
 
 [node name="ButtonActivationTest" type="AudioStreamPlayer3D" parent="PowerController" unique_id=1230520093]
-stream = ExtResource("5_knnkr")
+stream = ExtResource("7_0u30d")
 volume_db = 1.0
 unit_size = 4.0
 max_distance = 50.0
 
 [node name="BadSound" type="AudioStreamPlayer3D" parent="PowerController" unique_id=609107323]
-stream = ExtResource("6_bn8r8")
+stream = ExtResource("8_e5edu")
 volume_db = 1.0
 unit_size = 4.0
 max_distance = 50.0
 
 [node name="LightsAndSounds" type="Node3D" parent="." unique_id=878529201]
 
-[node name="Spotlight_Broken" parent="LightsAndSounds" unique_id=1246261875 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken" parent="LightsAndSounds" unique_id=1246261875 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.5, -2.100009)
 shadow_enabled = true
 MAX_ON_TIME = 10.0
 MIN_ON_TIME = 1.0
 
-[node name="Spotlight_Broken8" parent="LightsAndSounds" unique_id=334649805 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken8" parent="LightsAndSounds" unique_id=334649805 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 5.800507, -6.9000087)
 shadow_enabled = true
 spot_range = 15.0
@@ -722,7 +722,7 @@ MIN_ON_TIME = 1.0
 light_volumetric_fog_energy = 0.0
 omni_range = 10.0
 
-[node name="Spotlight_Broken11" parent="LightsAndSounds" unique_id=704066431 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken11" parent="LightsAndSounds" unique_id=704066431 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -20, 5.800507, -6.9000087)
 shadow_enabled = true
 spot_range = 15.0
@@ -734,7 +734,7 @@ MIN_ON_TIME = 1.0
 light_volumetric_fog_energy = 0.0
 omni_range = 10.0
 
-[node name="Spotlight_Broken12" parent="LightsAndSounds" unique_id=1674624297 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken12" parent="LightsAndSounds" unique_id=1674624297 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -40, 5.800507, -6.9000087)
 shadow_enabled = true
 spot_range = 15.0
@@ -746,7 +746,7 @@ MIN_ON_TIME = 1.0
 light_volumetric_fog_energy = 0.0
 omni_range = 10.0
 
-[node name="Spotlight_Broken9" parent="LightsAndSounds" unique_id=634451829 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken9" parent="LightsAndSounds" unique_id=634451829 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 20, 5.800507, -6.9000087)
 shadow_enabled = true
 spot_range = 15.0
@@ -758,7 +758,7 @@ MIN_ON_TIME = 1.0
 light_volumetric_fog_energy = 0.0
 omni_range = 10.0
 
-[node name="Spotlight_Broken10" parent="LightsAndSounds" unique_id=738547116 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken10" parent="LightsAndSounds" unique_id=738547116 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 40, 5.800507, -6.9000087)
 shadow_enabled = true
 spot_range = 15.0
@@ -770,32 +770,32 @@ MIN_ON_TIME = 1.0
 light_volumetric_fog_energy = 0.0
 omni_range = 10.0
 
-[node name="Spotlight_Broken7" parent="LightsAndSounds" unique_id=1224644634 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken7" parent="LightsAndSounds" unique_id=1224644634 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.5, 20.89999)
 shadow_enabled = true
 MAX_ON_TIME = 40.0
 MIN_ON_TIME = 10.0
 
-[node name="Spotlight_Broken2" parent="LightsAndSounds" unique_id=224031493 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken2" parent="LightsAndSounds" unique_id=224031493 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 3.5, 2.1132264)
 shadow_enabled = true
 
-[node name="Spotlight_Broken3" parent="LightsAndSounds" unique_id=958469517 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken3" parent="LightsAndSounds" unique_id=958469517 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -19, 3.5, -2.1)
 shadow_enabled = true
 IsBroken = true
 
-[node name="Spotlight_Broken4" parent="LightsAndSounds" unique_id=1609506866 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken4" parent="LightsAndSounds" unique_id=1609506866 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -18.947592, 3.5, 2.1132264)
 shadow_enabled = true
 IsBroken = true
 
-[node name="Spotlight_Broken5" parent="LightsAndSounds" unique_id=1435078105 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken5" parent="LightsAndSounds" unique_id=1435078105 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 19.052408, 3.5, -2.100009)
 shadow_enabled = true
 IsBroken = true
 
-[node name="Spotlight_Broken6" parent="LightsAndSounds" unique_id=206947535 instance=ExtResource("2_kh3w1")]
+[node name="Spotlight_Broken6" parent="LightsAndSounds" unique_id=206947535 instance=ExtResource("9_nqcep")]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 19.052408, 3.5, 2.1132264)
 shadow_enabled = true
 IsBroken = true
@@ -803,98 +803,98 @@ IsBroken = true
 [node name="BaseMusic" type="AudioStreamPlayer3D" parent="LightsAndSounds" unique_id=420441174 groups=["Power_Sounds"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 3)
 visible = false
-stream = ExtResource("5_06113")
+stream = ExtResource("10_br0ur")
 volume_db = 2.0
 unit_size = 5.0
 autoplay = true
 max_distance = 40.0
 bus = &"Announcer"
-script = ExtResource("11_e2oj3")
+script = ExtResource("11_u1ip7")
 
 [node name="Stores" type="Node3D" parent="." unique_id=2042407521]
 
-[node name="Store_Basic" parent="Stores" unique_id=1896650149 instance=ExtResource("10_5emcc")]
+[node name="Store_Basic" parent="Stores" unique_id=1896650149 instance=ExtResource("12_dvqgi")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13, 0.1, -14.174)
 
-[node name="Store_Basic3" parent="Stores" unique_id=695033765 instance=ExtResource("10_5emcc")]
+[node name="Store_Basic3" parent="Stores" unique_id=695033765 instance=ExtResource("12_dvqgi")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13, 2.5, -17.674)
 
-[node name="Store_Basic23" parent="Stores" unique_id=1792068955 instance=ExtResource("10_5emcc")]
+[node name="Store_Basic23" parent="Stores" unique_id=1792068955 instance=ExtResource("12_dvqgi")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, 2.5, -17.674)
 
-[node name="Store_Basic8" parent="Stores" unique_id=1981679511 instance=ExtResource("10_5emcc")]
+[node name="Store_Basic8" parent="Stores" unique_id=1981679511 instance=ExtResource("12_dvqgi")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, 0.1, -14.174)
 
-[node name="Store_Basic2" parent="Stores" unique_id=1380081326 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic2" parent="Stores" unique_id=1380081326 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 0, -14.6)
 
-[node name="Store_Basic22" parent="Stores" unique_id=1074412878 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic22" parent="Stores" unique_id=1074412878 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, 2.5, -14.6)
 
-[node name="Store_Basic5" parent="Stores" unique_id=143141256 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic5" parent="Stores" unique_id=143141256 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28, 0, -14.6)
 
-[node name="Store_Basic9" parent="Stores" unique_id=617353758 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic9" parent="Stores" unique_id=617353758 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -34, 0, -14.6)
 
-[node name="Store_Basic10" parent="Stores" unique_id=1335318987 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic10" parent="Stores" unique_id=1335318987 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -40, 0, -14.6)
 
-[node name="Store_Basic11" parent="Stores" unique_id=1032132839 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic11" parent="Stores" unique_id=1032132839 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -46, 0, -14.6)
 
-[node name="Store_Basic24" parent="Stores" unique_id=917269816 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic24" parent="Stores" unique_id=917269816 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -28, 2.5, -14.6)
 
-[node name="Store_Basic6" parent="Stores" unique_id=634883678 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic6" parent="Stores" unique_id=634883678 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -22, 0, -14.6)
 
-[node name="Store_Basic28" parent="Stores" unique_id=1443506948 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic28" parent="Stores" unique_id=1443506948 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -22, 2.5, -14.6)
 
-[node name="Store_Basic25" parent="Stores" unique_id=2034252976 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic25" parent="Stores" unique_id=2034252976 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -34, 2.5, -14.6)
 
-[node name="Store_Basic26" parent="Stores" unique_id=2000209471 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic26" parent="Stores" unique_id=2000209471 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -40, 2.5, -14.6)
 
-[node name="Store_Basic27" parent="Stores" unique_id=1050559253 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic27" parent="Stores" unique_id=1050559253 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -46, 2.5, -14.6)
 
-[node name="Store_Basic12" parent="Stores" unique_id=1353298437 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic12" parent="Stores" unique_id=1353298437 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 46, 0, -14.6)
 
-[node name="Store_Basic13" parent="Stores" unique_id=270674235 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic13" parent="Stores" unique_id=270674235 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 40, 0, -14.6)
 
-[node name="Store_Basic14" parent="Stores" unique_id=1543553251 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic14" parent="Stores" unique_id=1543553251 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 34, 0, -14.6)
 
-[node name="Store_Basic15" parent="Stores" unique_id=1045259076 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic15" parent="Stores" unique_id=1045259076 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28, 0, -14.6)
 
-[node name="Store_Basic16" parent="Stores" unique_id=640366296 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic16" parent="Stores" unique_id=640366296 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 46, 2.5, -14.6)
 
-[node name="Store_Basic17" parent="Stores" unique_id=176530063 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic17" parent="Stores" unique_id=176530063 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 40, 2.5, -14.6)
 
-[node name="Store_Basic18" parent="Stores" unique_id=1060215287 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic18" parent="Stores" unique_id=1060215287 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 34, 2.5, -14.6)
 
-[node name="Store_Basic19" parent="Stores" unique_id=951363528 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic19" parent="Stores" unique_id=951363528 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28, 2.5, -14.6)
 
-[node name="Store_Basic4" parent="Stores" unique_id=195359713 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic4" parent="Stores" unique_id=195359713 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 0, -14.6)
 
-[node name="Store_Basic20" parent="Stores" unique_id=714307811 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic20" parent="Stores" unique_id=714307811 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 2.5, -14.6)
 
-[node name="Store_Basic7" parent="Stores" unique_id=1540642740 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic7" parent="Stores" unique_id=1540642740 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 22, 0, -14.6)
 
-[node name="Store_Basic21" parent="Stores" unique_id=439517105 instance=ExtResource("11_mtdkg")]
+[node name="Store_Basic21" parent="Stores" unique_id=439517105 instance=ExtResource("13_slomp")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 22, 2.5, -14.6)
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1813272127]
@@ -1060,18 +1060,18 @@ skeleton = NodePath("../..")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=2121338343]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.7, -18)
-stream = ExtResource("15_p7u7d")
+stream = ExtResource("14_sp7ko")
 unit_size = 1.0
 autoplay = true
 max_distance = 5.0
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2132139832]
-stream = ExtResource("16_3m5m2")
+stream = ExtResource("15_pdld6")
 volume_db = 10.0
 bus = &"Music"
 
 [node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=975398803]
-stream = ExtResource("17_ehe13")
+stream = ExtResource("16_8lton")
 volume_db = -20.0
 pitch_scale = 0.6
 autoplay = true
@@ -1081,72 +1081,72 @@ bus = &"Music"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0)
 gi_mode = 0
 mesh = SubResource("PlaneMesh_7q5vd")
-surface_material_override/0 = ExtResource("18_ehe13")
+surface_material_override/0 = ExtResource("17_u4r1a")
 
-[node name="femaleplaceholderCharWalkCycleanim2" parent="." unique_id=1914348134 instance=ExtResource("19_e2oj3")]
+[node name="femaleplaceholderCharWalkCycleanim2" parent="." unique_id=1914348134 instance=ExtResource("18_0ond0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, -18.314)
 
 [node name="Seat Rows" type="Node3D" parent="." unique_id=1396566251]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 
-[node name="SeatRows7" parent="Seat Rows" unique_id=374113060 instance=ExtResource("19_qyihm")]
+[node name="SeatRows7" parent="Seat Rows" unique_id=374113060 instance=ExtResource("19_s108q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 11.5)
 
-[node name="SeatRows15" parent="Seat Rows" unique_id=74655946 instance=ExtResource("20_hyg67")]
+[node name="SeatRows15" parent="Seat Rows" unique_id=74655946 instance=ExtResource("20_vmmh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 11.5)
 
-[node name="SeatRows17" parent="Seat Rows" unique_id=631465835 instance=ExtResource("19_qyihm")]
+[node name="SeatRows17" parent="Seat Rows" unique_id=631465835 instance=ExtResource("19_s108q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 11.5)
 
-[node name="SeatRows18" parent="Seat Rows" unique_id=228357121 instance=ExtResource("20_hyg67")]
+[node name="SeatRows18" parent="Seat Rows" unique_id=228357121 instance=ExtResource("20_vmmh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 11.5)
 
-[node name="SeatRows19" parent="Seat Rows" unique_id=191555861 instance=ExtResource("19_qyihm")]
+[node name="SeatRows19" parent="Seat Rows" unique_id=191555861 instance=ExtResource("19_s108q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 11.5)
 
-[node name="SeatRows20" parent="Seat Rows" unique_id=28216478 instance=ExtResource("20_hyg67")]
+[node name="SeatRows20" parent="Seat Rows" unique_id=28216478 instance=ExtResource("20_vmmh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 11.5)
 
-[node name="SeatRows16" parent="Seat Rows" unique_id=1374628374 instance=ExtResource("20_hyg67")]
+[node name="SeatRows16" parent="Seat Rows" unique_id=1374628374 instance=ExtResource("20_vmmh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 11.5)
 
-[node name="SeatRows21" parent="Seat Rows" unique_id=529020177 instance=ExtResource("19_qyihm")]
+[node name="SeatRows21" parent="Seat Rows" unique_id=529020177 instance=ExtResource("19_s108q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 11.5)
 
-[node name="SeatRows22" parent="Seat Rows" unique_id=1483972187 instance=ExtResource("20_hyg67")]
+[node name="SeatRows22" parent="Seat Rows" unique_id=1483972187 instance=ExtResource("20_vmmh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 11.5)
 
-[node name="SeatRows23" parent="Seat Rows" unique_id=1270356709 instance=ExtResource("19_qyihm")]
+[node name="SeatRows23" parent="Seat Rows" unique_id=1270356709 instance=ExtResource("19_s108q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, 11.5)
 
-[node name="SeatRows24" parent="Seat Rows" unique_id=101746682 instance=ExtResource("20_hyg67")]
+[node name="SeatRows24" parent="Seat Rows" unique_id=101746682 instance=ExtResource("20_vmmh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, 11.5)
 
-[node name="SeatRows25" parent="Seat Rows" unique_id=614729520 instance=ExtResource("19_qyihm")]
+[node name="SeatRows25" parent="Seat Rows" unique_id=614729520 instance=ExtResource("19_s108q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, 11.5)
 
-[node name="SeatRows26" parent="Seat Rows" unique_id=863401032 instance=ExtResource("20_hyg67")]
+[node name="SeatRows26" parent="Seat Rows" unique_id=863401032 instance=ExtResource("20_vmmh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, 11.5)
 
-[node name="SeatRows27" parent="Seat Rows" unique_id=1076814459 instance=ExtResource("20_hyg67")]
+[node name="SeatRows27" parent="Seat Rows" unique_id=1076814459 instance=ExtResource("20_vmmh6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 11.5)
 
-[node name="TV Screen" parent="." unique_id=977943840 instance=ExtResource("20_n5bj0")]
+[node name="TV Screen" parent="." unique_id=977943840 instance=ExtResource("21_dgw0h")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 2.2)
 
-[node name="TV Screen2" parent="." unique_id=1109417123 instance=ExtResource("20_n5bj0")]
+[node name="TV Screen2" parent="." unique_id=1109417123 instance=ExtResource("21_dgw0h")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 4, -2.2)
 
-[node name="TV Screen5" parent="." unique_id=229179294 instance=ExtResource("20_n5bj0")]
+[node name="TV Screen5" parent="." unique_id=229179294 instance=ExtResource("21_dgw0h")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 4, 20.800001)
 
-[node name="TV Screen3" parent="." unique_id=90715014 instance=ExtResource("20_n5bj0")]
+[node name="TV Screen3" parent="." unique_id=90715014 instance=ExtResource("21_dgw0h")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.2, 4, 0)
 
-[node name="TV Screen4" parent="." unique_id=614066219 instance=ExtResource("20_n5bj0")]
+[node name="TV Screen4" parent="." unique_id=614066219 instance=ExtResource("21_dgw0h")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.2, 4, 0)
 
-[node name="Blood" parent="." unique_id=1248938339 instance=ExtResource("22_hyg67")]
+[node name="Blood" parent="." unique_id=1248938339 instance=ExtResource("22_5u2im")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5055615, 0.01564461, -16.078934)
 
 [editable path="Environment"]
