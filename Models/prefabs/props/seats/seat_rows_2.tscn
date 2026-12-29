@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ds6a2ut720ai1"]
 
 [ext_resource type="PackedScene" uid="uid://d6dl32a678yf" path="res://Models/props/Airport Table/airport_table.tscn" id="1_xxyfc"]
-[ext_resource type="PackedScene" uid="uid://dak85meuwjo2l" path="res://Models/prefabs/props/seat.tscn" id="2_r0vw3"]
+[ext_resource type="PackedScene" uid="uid://dak85meuwjo2l" path="res://Models/prefabs/props/seats/seat.tscn" id="2_r0vw3"]
 
 [node name="SeatRows" type="Node3D" unique_id=374113060]
 
