@@ -26,14 +26,19 @@ theme_override_constants/margin_bottom = 50
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=2054253653]
 layout_mode = 2
 
-[node name="Zone1" type="Button" parent="MarginContainer/VBoxContainer" unique_id=355870940]
+[node name="Zone_Entrance" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1970559930]
 layout_mode = 2
 size_flags_vertical = 10
-text = "Zone1_blocky"
+text = "Zone Entrance"
 
-[node name="Node3D" type="Button" parent="MarginContainer/VBoxContainer" unique_id=346457965]
+[node name="Zone_Hotel" type="Button" parent="MarginContainer/VBoxContainer" unique_id=346457965]
 layout_mode = 2
-text = "node_3d"
+text = "Zone Hotel"
 
-[connection signal="pressed" from="MarginContainer/VBoxContainer/Zone1" to="." method="_on_zone_1_pressed"]
-[connection signal="pressed" from="MarginContainer/VBoxContainer/Node3D" to="." method="_on_node_3d_pressed"]
+[node name="Zone_Old" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1906320035]
+layout_mode = 2
+text = "Zone Old"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Zone_Entrance" to="." method="_on_zone_entrance_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Zone_Hotel" to="." method="_on_zone_hotel_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Zone_Old" to="." method="_on_zone_old_pressed"]

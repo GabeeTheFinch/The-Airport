@@ -9,7 +9,7 @@
 [ext_resource type="AudioStream" uid="uid://cf8cwl6hcnbjg" path="res://Audio/Interfaces/BadSound.WAV" id="6_v7mu5"]
 [ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="8_0bmjj"]
 [ext_resource type="AudioStream" uid="uid://kvmw1y7a8f8a" path="res://Audio/Interfaces/ButtonActivationTest.WAV" id="8_moau2"]
-[ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment.tscn" id="9_fajgt"]
+[ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment_Outside.tscn" id="9_fajgt"]
 [ext_resource type="LightmapGIData" uid="uid://c4g1ritt8eai2" path="res://Levels/Environments/node_3d.lmbake" id="10_3unob"]
 [ext_resource type="PackedScene" uid="uid://dmlnauwbupyco" path="res://Models/prefabs/Stores/store_basic.tscn" id="15_f5a2h"]
 [ext_resource type="PackedScene" uid="uid://dnc58yl4jtn4j" path="res://Models/prefabs/Stores/store_basic_square.tscn" id="16_274bp"]
@@ -347,6 +347,8 @@ _data = {
 &"RESET": SubResource("Animation_6vp7a")
 }
 
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_cg0vg"]
+
 [sub_resource type="ArrayMesh" id="ArrayMesh_gu0mu"]
 lightmap_size_hint = Vector2i(2446, 2058)
 _surfaces = [{
@@ -679,6 +681,9 @@ blend_times = [&"LOW", &"BASE", 5.0, &"LOW", &"LOW", 5.0]
 
 [node name="Environment" parent="Node3D" unique_id=291372822 instance=ExtResource("9_fajgt")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.289701, 1.2247449, -2.550693)
+
+[node name="WorldEnvironment" parent="Node3D/Environment" index="0" unique_id=1681943689]
+camera_attributes = SubResource("CameraAttributesPractical_cg0vg")
 
 [node name="DirectionalLight3D" parent="Node3D/Environment" index="1" unique_id=1741434350]
 light_energy = 2.0

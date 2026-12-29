@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://bkr1sdyy6js2o"]
 
 [ext_resource type="Script" uid="uid://bs46p4d31hkdc" path="res://Levels/Scripts/node_3d.gd" id="1_06113"]
-[ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment.tscn" id="2_88f8e"]
+[ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment_Outside.tscn" id="2_88f8e"]
 [ext_resource type="Script" uid="uid://dbp3side4hbn" path="res://Scripts/System_Raid.gd" id="2_cg0vg"]
 [ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="2_kh3w1"]
 [ext_resource type="LightmapGIData" uid="uid://c4g1ritt8eai2" path="res://Levels/Environments/node_3d.lmbake" id="2_r55in"]
@@ -22,6 +22,8 @@
 [ext_resource type="PackedScene" uid="uid://ds6a2ut720ai1" path="res://Models/prefabs/props/seat_rows_2.tscn" id="20_hyg67"]
 [ext_resource type="PackedScene" uid="uid://d22xqy6iebij2" path="res://Models/prefabs/props/tv_screen.tscn" id="20_n5bj0"]
 [ext_resource type="PackedScene" uid="uid://cjp2l7fvrv5hr" path="res://Materials/blood_decal.tscn" id="22_hyg67"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_cg0vg"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_g6j08"]
 lightmap_size_hint = Vector2i(206, 38)
@@ -501,10 +503,13 @@ _surfaces = [{
 [sub_resource type="PlaneMesh" id="PlaneMesh_7q5vd"]
 size = Vector2(400, 400)
 
-[node name="Node3D" type="Node3D" unique_id=1189904301]
+[node name="Zone_Entrance" type="Node3D" unique_id=1189904301]
 script = ExtResource("1_06113")
 
 [node name="Environment" parent="." unique_id=291372822 instance=ExtResource("2_88f8e")]
+
+[node name="WorldEnvironment" parent="Environment" index="0" unique_id=1681943689]
+camera_attributes = SubResource("CameraAttributesPractical_cg0vg")
 
 [node name="DirectionalLight3D2" parent="Environment" index="2" unique_id=47604472]
 visible = false
