@@ -1,16 +1,110 @@
 [gd_scene format=3 uid="uid://klyjk4bdx8fx"]
 
+[ext_resource type="Script" uid="uid://bnj7ofhc10gf8" path="res://Player/scripts/inventory.gd" id="1_23vm5"]
+[ext_resource type="Shader" uid="uid://di5upeaoie82g" path="res://shaders/Blur.gdshader" id="2_7g8kd"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7g8kd"]
+shader = ExtResource("2_7g8kd")
+shader_parameter/lod = 5.0
+
+[sub_resource type="Gradient" id="Gradient_7g8kd"]
+colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0knst"]
+gradient = SubResource("Gradient_7g8kd")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0, 1)
+
+[sub_resource type="Gradient" id="Gradient_fxcd2"]
+offsets = PackedFloat32Array(0, 0.49632353, 1)
+colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_7g8kd"]
+gradient = SubResource("Gradient_fxcd2")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0, 0)
+
 [node name="Inventory" type="Control" unique_id=2052576152]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_23vm5")
 
-[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=343800121]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1017509384]
+z_index = 1
+material = SubResource("ShaderMaterial_7g8kd")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=772203364]
+[node name="BoxContainer" type="BoxContainer" parent="." unique_id=1968043125]
+z_index = 1
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 0.5
+grow_vertical = 2
+vertical = true
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="BoxContainer" unique_id=343800121]
+z_index = 1
+layout_mode = 2
+size_flags_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="BoxContainer/SubViewportContainer" unique_id=530128115]
+custom_minimum_size = Vector2(300, 300)
+custom_maximum_size = Vector2(300, 300)
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
+texture = SubResource("GradientTexture2D_0knst")
+
+[node name="SubViewport" type="SubViewport" parent="BoxContainer/SubViewportContainer" unique_id=772203364]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(300, 300)
+render_target_update_mode = 4
+
+[node name="Camera3D" type="Camera3D" parent="BoxContainer/SubViewportContainer/SubViewport" unique_id=739695456]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.2)
+cull_mask = 1048064
+fov = 45.0
+
+[node name="OmniLight3D" type="OmniLight3D" parent="BoxContainer/SubViewportContainer/SubViewport/Camera3D" unique_id=400739957]
+unique_name_in_owner = true
+layers = 512
+light_color = Color(0.1170533, 0.15047148, 0.3359375, 1)
+light_energy = 0.0
+
+[node name="HealthLabel" type="Label" parent="BoxContainer" unique_id=961851240]
+layout_mode = 2
+text = "Health"
+horizontal_alignment = 1
+
+[node name="HealthValue" type="Label" parent="BoxContainer" unique_id=1681865072]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 18
+text = "0"
+horizontal_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1282880135]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_7g8kd")

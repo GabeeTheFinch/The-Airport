@@ -251,7 +251,16 @@ shadow_enabled = true
 omni_range = 1.0
 omni_attenuation = 0.05
 
+[node name="InventoryCamera" type="Camera3D" parent="Armature/GeneralSkeleton/BoneAttachment3D" index="7" unique_id=108305969]
+transform = Transform3D(1.3798941, -1.615588e-08, 0.36974153, 0, 1.4285713, 6.3329935e-08, -0.3697415, 0, 1.3798939, 0.17142856, 0.12583876, 0.35323763)
+fov = 50.0
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Armature/GeneralSkeleton/BoneAttachment3D/InventoryCamera" index="0" unique_id=229689859]
+transform = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, 0, 0, 0)
+update_scale = false
+
 [node name="Mannequin" parent="Armature/GeneralSkeleton" index="2" unique_id=391960214]
+layers = 513
 gi_mode = 2
 surface_material_override/0 = ExtResource("3_ovw4j")
 surface_material_override/1 = ExtResource("3_ovw4j")

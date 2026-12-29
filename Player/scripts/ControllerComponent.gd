@@ -20,7 +20,7 @@ class_name ControllerComponent extends Node
 @export var Flashlight_Indirect : OmniLight3D
 @export var Flashlight_audio : AudioStreamPlayer3D
 @export var Animation_Component: AnimationComponent
-@export var Health_Component: HealthComponent
+@export var Health_Component: HealthPlayerComponent
 @export var SpringCamera: SpringArm3D
 @export var Camera: Camera3D
 @export var CameraPivot : Node3D

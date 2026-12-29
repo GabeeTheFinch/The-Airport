@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://qaadlrolvl8u" path="res://Player/Models/Placeholders/ual_1_standard.tscn" id="1_evukk"]
 [ext_resource type="Script" uid="uid://cvqnqv0mt4adw" path="res://Player/scripts/PlayerCharacter.gd" id="1_svflk"]
+[ext_resource type="PackedScene" uid="uid://klyjk4bdx8fx" path="res://UI/inventory.tscn" id="2_ay2yp"]
 [ext_resource type="Script" uid="uid://boekiy3i0at58" path="res://Player/scripts/ControllerComponent.gd" id="3_bquxj"]
 [ext_resource type="Script" uid="uid://cfeelcf22t4li" path="res://Player/scripts/HealthPlayerComponent.gd" id="3_svflk"]
 [ext_resource type="Shader" uid="uid://bgthg78vhdom" path="res://shaders/BloodEffect.gdshader" id="5_ay2yp"]
@@ -142,6 +143,10 @@ Health_Component = NodePath("HealthPlayerComponent")
 Controller_Component = NodePath("ControllerComponent")
 Animation_Component = NodePath("AnimationComponent")
 
+[node name="Inventory" parent="." unique_id=2052576152 node_paths=PackedStringArray("RemoteTrans", "Player") instance=ExtResource("2_ay2yp")]
+RemoteTrans = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/InventoryCamera/RemoteTransform3D")
+Player = NodePath("..")
+
 [node name="Control" type="Control" parent="." unique_id=306328622]
 layout_mode = 3
 anchors_preset = 15
@@ -194,7 +199,7 @@ Flashlight = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3
 Flashlight_Indirect = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/OmniLight3D")
 Flashlight_audio = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/AudioStreamPlayer3D")
 Animation_Component = NodePath("../AnimationComponent")
-Health_Component = NodePath("")
+Health_Component = NodePath("../HealthPlayerComponent")
 SpringCamera = NodePath("../CameraPivot/SpringArm3D")
 Camera = NodePath("../CameraPivot/SpringArm3D/Camera3D")
 CameraPivot = NodePath("../CameraPivot")
@@ -216,6 +221,7 @@ spring_length = -0.9
 
 [node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=1163811094]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0.112, -0.9)
+current = true
 far = 500.0
 
 [node name="OmniLight3D" type="OmniLight3D" parent="CameraPivot/SpringArm3D/Camera3D" unique_id=1711721555]
@@ -244,5 +250,3 @@ anim_player = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/AnimationPlaye
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2104157655]
 libraries/ = SubResource("AnimationLibrary_ay2yp")
 speed_scale = 0.4
-
-[editable path="UAL1_Standard"]
