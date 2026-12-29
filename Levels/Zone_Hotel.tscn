@@ -768,6 +768,48 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17.
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
 size = Vector3(0.1, 1.9, 1.5)
 
+[node name="Wall67" type="CSGCombiner3D" parent="." unique_id=227383061]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -18.8, 0, 2.2)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Wall67" unique_id=205651342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+size = Vector3(0.1, 1.9, 1.5)
+
+[node name="Wall68" type="CSGCombiner3D" parent="." unique_id=1217790432]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -18.8, 1.9, 2.2)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Wall68" unique_id=1347118911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+size = Vector3(0.1, 1.9, 1.5)
+
+[node name="Wall69" type="CSGCombiner3D" parent="." unique_id=1960113467]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -20.3, 0, 2.2)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Wall69" unique_id=1966949761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+size = Vector3(0.1, 1.9, 1.5)
+
+[node name="Wall70" type="CSGCombiner3D" parent="." unique_id=1701316126]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -20.3, 1.9, 2.2)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Wall70" unique_id=2070866679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+size = Vector3(0.1, 1.9, 1.5)
+
+[node name="Wall71" type="CSGCombiner3D" parent="." unique_id=1202355714]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -21.8, 0, 2.2)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Wall71" unique_id=12780428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+size = Vector3(0.1, 1.9, 1.5)
+
+[node name="Wall72" type="CSGCombiner3D" parent="." unique_id=1763979793]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -21.8, 1.9, 2.2)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Wall72" unique_id=2010172137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+size = Vector3(0.1, 1.9, 1.5)
+
 [node name="Wall10" type="CSGCombiner3D" parent="." unique_id=1430797609]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
 
