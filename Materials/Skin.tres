@@ -12,22 +12,13 @@ height = 100
 fill_from = Vector2(0.189, 0.45)
 fill_to = Vector2(0.19, 0.452)
 
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_mkvp1"]
-frequency = 0.0493
-
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_cx5vb"]
-noise = SubResource("FastNoiseLite_mkvp1")
-
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lk6pk"]
 render_priority = 0
 shader = ExtResource("1_cx5vb")
 shader_parameter/blood_color = Color(0.35, 0.01, 0.01, 1)
 shader_parameter/blood_amount = 0.89999997615814
-shader_parameter/splatter_scale = 25.00000118424012
 shader_parameter/edge_softness = 0.08
-shader_parameter/move_speed = 0.05
 shader_parameter/blood_mask = ExtResource("2_o27dp")
-shader_parameter/blood_waves = SubResource("NoiseTexture2D_cx5vb")
 shader_parameter/blood_gradient = SubResource("GradientTexture2D_4auh0")
 
 [resource]

@@ -21,6 +21,7 @@
 [ext_resource type="PackedScene" uid="uid://dts54h8j47gxx" path="res://Models/prefabs/props/seat_rows_3.tscn" id="19_qyihm"]
 [ext_resource type="PackedScene" uid="uid://ds6a2ut720ai1" path="res://Models/prefabs/props/seat_rows_2.tscn" id="20_hyg67"]
 [ext_resource type="PackedScene" uid="uid://d22xqy6iebij2" path="res://Models/prefabs/props/tv_screen.tscn" id="20_n5bj0"]
+[ext_resource type="PackedScene" uid="uid://cjp2l7fvrv5hr" path="res://Materials/blood_decal.tscn" id="22_hyg67"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_g6j08"]
 lightmap_size_hint = Vector2i(206, 38)
@@ -502,7 +503,6 @@ size = Vector2(400, 400)
 
 [node name="Node3D" type="Node3D" unique_id=1189904301]
 script = ExtResource("1_06113")
-Debug_Mode = true
 
 [node name="Environment" parent="." unique_id=291372822 instance=ExtResource("2_88f8e")]
 
@@ -673,12 +673,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 4, 3)
 size = Vector3(0.1, 10, 0.1)
 
 [node name="TP-Player3D" parent="." unique_id=272946392 instance=ExtResource("3_r55in")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -15.2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0, -15.2)
 floor_constant_speed = false
 Player_Health = 40.0
 Can_Run = true
 Can_Use_Light = true
 Animation_Blend_Speed = 1.0
+Debug_Mode = false
 Intro = true
 
 [node name="PowerController" parent="." unique_id=541232436 instance=ExtResource("5_yp8e6")]
@@ -1139,6 +1140,9 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.2,
 
 [node name="TV Screen4" parent="." unique_id=614066219 instance=ExtResource("20_n5bj0")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.2, 4, 0)
+
+[node name="Blood" parent="." unique_id=1248938339 instance=ExtResource("22_hyg67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5055615, 0.01564461, -16.078934)
 
 [editable path="Environment"]
 [editable path="LightsAndSounds/Spotlight_Broken8"]

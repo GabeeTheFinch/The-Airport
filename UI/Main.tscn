@@ -8,6 +8,7 @@
 [ext_resource type="Environment" uid="uid://dk2ck6n8ed5vv" path="res://Levels/Environments/Base_environment.tres" id="5_viwiq"]
 [ext_resource type="AudioStream" uid="uid://cf8cwl6hcnbjg" path="res://Audio/Interfaces/BadSound.WAV" id="6_v7mu5"]
 [ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="8_0bmjj"]
+[ext_resource type="AudioStream" uid="uid://kvmw1y7a8f8a" path="res://Audio/Interfaces/ButtonActivationTest.WAV" id="8_moau2"]
 [ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment.tscn" id="9_fajgt"]
 [ext_resource type="LightmapGIData" uid="uid://c4g1ritt8eai2" path="res://Levels/Environments/node_3d.lmbake" id="10_3unob"]
 [ext_resource type="PackedScene" uid="uid://dmlnauwbupyco" path="res://Models/prefabs/Stores/store_basic.tscn" id="15_f5a2h"]
@@ -610,10 +611,11 @@ theme_override_styles/pressed = SubResource("StyleBoxLine_vuf2d")
 theme_override_styles/hover = SubResource("StyleBoxLine_erwij")
 text = "Credits"
 
-[node name="Start Menu" parent="MarginContainer" unique_id=1873106219 node_paths=PackedStringArray("ButtonClick") instance=ExtResource("2_81h23")]
+[node name="Start Menu" parent="MarginContainer" unique_id=1873106219 node_paths=PackedStringArray("ButtonClick", "GoodButtonClick") instance=ExtResource("2_81h23")]
 visible = false
 layout_mode = 2
 ButtonClick = NodePath("../../ButtonClick")
+GoodButtonClick = NodePath("../../ButtonClick2")
 
 [node name="Credits" parent="MarginContainer" unique_id=1001380966 instance=ExtResource("2_1t85u")]
 visible = false
@@ -656,6 +658,11 @@ bus = &"Music"
 
 [node name="ButtonClick" type="AudioStreamPlayer2D" parent="." unique_id=1051331274]
 stream = ExtResource("6_v7mu5")
+bus = &"SFX"
+
+[node name="ButtonClick2" type="AudioStreamPlayer2D" parent="." unique_id=983487219]
+stream = ExtResource("8_moau2")
+volume_db = 10.0
 bus = &"SFX"
 
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=1284769634]

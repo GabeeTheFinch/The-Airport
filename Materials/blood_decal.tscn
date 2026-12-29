@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cjp2l7fvrv5hr"]
+
+[ext_resource type="Texture2D" uid="uid://boi2du1hw2pvg" path="res://Textures/Placeholders/Blood_texture_2d.tres" id="1_18c6k"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_18c6k"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_18c6k"]
+noise = SubResource("FastNoiseLite_18c6k")
+
+[node name="Blood" type="Decal" unique_id=1248938339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.76049995, 0)
+size = Vector3(1, 0.1, 1)
+texture_albedo = ExtResource("1_18c6k")
+texture_normal = SubResource("NoiseTexture2D_18c6k")
+texture_orm = ExtResource("1_18c6k")
