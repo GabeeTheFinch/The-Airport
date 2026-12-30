@@ -512,7 +512,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0, -15.2)
 floor_constant_speed = false
 Player_Health = 40.0
 Can_Run = true
-Can_Use_Light = true
 Animation_Blend_Speed = 1.0
 
 [node name="Environment" parent="." unique_id=291372822 instance=ExtResource("2_n5ngo")]
@@ -686,8 +685,9 @@ size = Vector3(0.1, 10, 0.1)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 4, 3)
 size = Vector3(0.1, 10, 0.1)
 
-[node name="PowerController" parent="." unique_id=541232436 instance=ExtResource("6_i20g4")]
+[node name="PowerController" parent="." unique_id=541232436 node_paths=PackedStringArray("GoodSound") instance=ExtResource("6_i20g4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -2)
+GoodSound = NodePath("ButtonActivationTest")
 
 [node name="ButtonActivationTest" type="AudioStreamPlayer3D" parent="PowerController" unique_id=1230520093]
 stream = ExtResource("7_0u30d")
