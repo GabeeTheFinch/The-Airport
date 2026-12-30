@@ -11,6 +11,8 @@ class_name InventoryComponent extends Control
 @onready var ItemLight : OmniLight3D = %ItemLight
 @onready var PivotPoint : Node3D = $ItemVisualContainer/SubViewportContainer/SubViewport/PivotPoint
 @onready var ItemVisualContainer : BoxContainer = $ItemVisualContainer
+@onready var Music : AudioStreamPlayer = $Music
+@onready var ButtonSound : AudioStreamPlayer = $ButtonSound
 # Called when the node enters the scene tree for the first time.
 var IsOpen = false :
 	set(value) :
@@ -37,20 +39,35 @@ func _process(delta: float) -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("Inventory") and CanOpen :
 		if visible :
+			CanOpen = false
+			await InterfaceComponent.fadeIn(0.5)
 			Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 			IsOpen = false
 			get_tree().paused = false
 			FaceLight.light_energy = 0
 			ItemLight.light_energy = 0
 			visible = false
+			var tween = create_tween()
+			tween.tween_property(Music,"volume_db", -80, 0.5)
+			await InterfaceComponent.fadeOut(0.5)
+			Music.stop()
+			CanOpen = true
 		else:
-			IsOpen = true
-			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+			CanOpen = false
+			await InterfaceComponent.fadeIn(1)
+			Music.play()
+			visible = true
 			get_tree().paused = true
+			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 			FaceLight.light_energy = 1
 			ItemLight.light_energy = 6
-			visible = true
+			IsOpen = true
 			HealthValue.text = str(Player.Health_Component.Health)
+			await InterfaceComponent.fadeOut(1)
+			var tween = create_tween()
+			tween.tween_property(Music,"volume_db", -10, 5)
+			await tween.finished
+			CanOpen = true
 	if Input.is_action_just_pressed("Action_Jump") and visible :
 		Next()
 
@@ -60,6 +77,7 @@ func Load() -> void:
 	ItemDesc.text = InventoryItems[current].ItemDesc
 
 func Next() -> void:
+	ButtonSound.play()
 	await MoveOut(0.1)
 	InventoryItems[current].ItemModel.hide()
 	current += 1

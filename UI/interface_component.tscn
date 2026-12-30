@@ -17,7 +17,7 @@ FpsLabel = NodePath("FPSLabel")
 [node name="BlackScreen" type="ColorRect" parent="." unique_id=751969735]
 process_mode = 3
 modulate = Color(1, 1, 1, 0)
-z_index = 1
+z_index = 2
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

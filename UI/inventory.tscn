@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://c0vhvsln0kntr" path="res://Items/Item_Test.tscn" id="3_k0eh3"]
 [ext_resource type="Material" uid="uid://dd4xwrwmwhmmj" path="res://Textures/Placeholders/PlaceHolder_material_1.tres" id="4_k0eh3"]
 [ext_resource type="Environment" uid="uid://dk2ck6n8ed5vv" path="res://Levels/Environments/Base_environment.tres" id="6_qf0od"]
+[ext_resource type="AudioStream" uid="uid://dc6ihitg5brgr" path="res://Audio/Music/ambient/TimorianAmbientMusic.WAV" id="7_nl306"]
+[ext_resource type="AudioStream" uid="uid://cf8cwl6hcnbjg" path="res://Audio/Interfaces/BadSound.WAV" id="8_yc0b1"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_7g8kd"]
 shader = ExtResource("2_7g8kd")
@@ -250,6 +252,13 @@ color = Color(0, 0, 0, 1)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1654449242]
 libraries/ = SubResource("AnimationLibrary_nl306")
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1313998389]
+stream = ExtResource("7_nl306")
+volume_db = -80.0
+
+[node name="ButtonSound" type="AudioStreamPlayer" parent="." unique_id=1492557905]
+stream = ExtResource("8_yc0b1")
 
 [editable path="ItemVisualContainer/SubViewportContainer/SubViewport/Flash"]
 [editable path="ItemVisualContainer/SubViewportContainer/SubViewport/Meds"]
