@@ -20,6 +20,7 @@ class_name PlayerCharacter extends CharacterBody3D
 @export var Health_Component : HealthPlayerComponent
 @export var Controller_Component : ControllerComponent
 @export var Animation_Component : AnimationComponent
+@export var Inventory_Component : InventoryComponent
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

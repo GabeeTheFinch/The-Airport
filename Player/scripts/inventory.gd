@@ -13,14 +13,19 @@ class_name InventoryComponent extends Control
 @onready var ItemVisualContainer : BoxContainer = $ItemVisualContainer
 @onready var Music : AudioStreamPlayer = $Music
 @onready var ButtonSound : AudioStreamPlayer = $ButtonSound
-# Called when the node enters the scene tree for the first time.
+@onready var SubViewPortItem : SubViewport = $ItemVisualContainer/SubViewportContainer/SubViewport
+@export var InventoryItems : Array[ItemComponent] = []
+
+var CanSwitch : bool = true
+signal ItemAdded(Item)
+
 var IsOpen = false :
 	set(value) :
 		IsOpen = value
 		set_process(value)
-
-@export var InventoryItems : Array[ItemComponent] = []
+		
 var current : float = 0
+
 func _ready() -> void:
 	Load()
 	IsOpen = false
@@ -68,8 +73,14 @@ func _unhandled_input(event: InputEvent) -> void:
 			tween.tween_property(Music,"volume_db", -10, 5)
 			await tween.finished
 			CanOpen = true
-	if Input.is_action_just_pressed("Action_Jump") and visible :
+	if Input.is_action_just_pressed("Action_Jump") and visible and CanSwitch :
 		Next()
+
+func AddItem(Item : ItemComponent) -> void:
+	InventoryItems.append(Item)
+	ItemAdded.emit(Item)
+	Item.ItemModel.hide()
+	pass
 
 func Load() -> void:
 	InventoryItems[current].ItemModel.show()
@@ -78,6 +89,7 @@ func Load() -> void:
 
 func Next() -> void:
 	ButtonSound.play()
+	CanSwitch = false
 	await MoveOut(0.1)
 	InventoryItems[current].ItemModel.hide()
 	current += 1
@@ -93,7 +105,8 @@ func Next() -> void:
 		ItemName.text = InventoryItems[current].ItemName
 		ItemDesc.text = InventoryItems[current].ItemDesc
 		print(current)
-	MoveIn(1)
+	await MoveIn(1)
+	CanSwitch = true
 	pass
 
 func MoveIn(duration: float) -> void:

@@ -133,7 +133,7 @@ _data = {
 &"RESET": SubResource("Animation_ay2yp")
 }
 
-[node name="TP-Player3D" type="CharacterBody3D" unique_id=272946392 node_paths=PackedStringArray("Health_Component", "Controller_Component", "Animation_Component")]
+[node name="TP-Player3D" type="CharacterBody3D" unique_id=272946392 node_paths=PackedStringArray("Health_Component", "Controller_Component", "Animation_Component", "Inventory_Component")]
 collision_layer = 4
 collision_mask = 3
 floor_constant_speed = true
@@ -142,6 +142,7 @@ Debug_Mode = true
 Health_Component = NodePath("HealthPlayerComponent")
 Controller_Component = NodePath("ControllerComponent")
 Animation_Component = NodePath("AnimationComponent")
+Inventory_Component = NodePath("Inventory")
 
 [node name="Inventory" parent="." unique_id=2052576152 node_paths=PackedStringArray("RemoteTrans", "Player") instance=ExtResource("2_ay2yp")]
 RemoteTrans = NodePath("../UAL1_Standard/Armature/GeneralSkeleton/BoneAttachment3D/InventoryCamera/RemoteTransform3D")

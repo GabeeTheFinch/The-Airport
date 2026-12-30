@@ -75,7 +75,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 script = ExtResource("1_23vm5")
-InventoryItems = [NodePath("ItemVisualContainer/SubViewportContainer/SubViewport/Flash"), NodePath("ItemVisualContainer/SubViewportContainer/SubViewport/Meds"), NodePath("ItemVisualContainer/SubViewportContainer/SubViewport/Weapon")]
+InventoryItems = [NodePath("ItemVisualContainer/SubViewportContainer/SubViewport/Meds"), NodePath("ItemVisualContainer/SubViewportContainer/SubViewport/Weapon")]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1017509384]
 material = SubResource("ShaderMaterial_7g8kd")
