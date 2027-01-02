@@ -90,7 +90,7 @@ func AddItem(Item : ItemComponent) -> void:
 	NewModel.rotation.z += 15
 	
 	if CheckModel(NewItem) :
-		print("wowzie")
+		pass
 		
 	ItemAdded.emit(NewItem)
 	NewItem.ItemModel.hide()
