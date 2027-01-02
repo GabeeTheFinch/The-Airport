@@ -30,10 +30,16 @@ func _on_interactable_component_player_out(Player: PlayerCharacter) -> void:
 
 func _on_interactable_component_interacted() -> void:
 	if CanInteract :
-		if IsOpen :
-			CloseDoor()
-		else :
-			OpenDoor()
+		if not IsLocked and not NeedsPower :
+			if IsOpen :
+				CloseDoor()
+			else :
+				OpenDoor()
+		if NeedsPower and IsPowerOn :
+			if IsOpen :
+				CloseDoor()
+			else :
+				OpenDoor()
 	
 
 func OpenDoor() -> void:
