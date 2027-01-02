@@ -14,7 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://dmlnauwbupyco" path="res://Models/prefabs/Stores/store_basic.tscn" id="12_dvqgi"]
 [ext_resource type="PackedScene" uid="uid://dnc58yl4jtn4j" path="res://Models/prefabs/Stores/store_basic_square.tscn" id="13_slomp"]
 [ext_resource type="AudioStream" uid="uid://dujakjr1cggkt" path="res://Audio/Music/ambient/TheBigTimorian.WAV" id="14_sp7ko"]
-[ext_resource type="PackedScene" uid="uid://nxugyv46dqgb" path="res://Models/Doors/interactable_door.tscn" id="14_wrt0n"]
+[ext_resource type="PackedScene" uid="uid://nxugyv46dqgb" path="res://Models/Doors/door_manual.tscn" id="14_wrt0n"]
 [ext_resource type="AudioStream" uid="uid://cbiwefo6c5g" path="res://Audio/Music/Intro.WAV" id="15_pdld6"]
 [ext_resource type="AudioStream" uid="uid://dsq42rrqa3ulo" path="res://Audio/Music/ambient/AmbientTest2.WAV" id="16_8lton"]
 [ext_resource type="Material" uid="uid://b24kr425h1i46" path="res://Textures/Placeholders/PlaceHolder_material_2.tres" id="17_u4r1a"]

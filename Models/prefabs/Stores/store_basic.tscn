@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://dmlnauwbupyco"]
 
-[ext_resource type="PackedScene" uid="uid://btsarlqpqa5gx" path="res://Models/Doors/door_sliding.tscn" id="1_bx227"]
+[ext_resource type="PackedScene" uid="uid://btsarlqpqa5gx" path="res://Models/Doors/door_automatic.tscn" id="1_bx227"]
 [ext_resource type="Material" uid="uid://1dh5fsbcec5" path="res://Materials/Glass_3d.tres" id="1_dt2du"]
 [ext_resource type="PackedScene" uid="uid://c5d65btbk3n26" path="res://Models/prefabs/props/storage/store_storage_1.tscn" id="2_2bskv"]
 [ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="3_dt2du"]

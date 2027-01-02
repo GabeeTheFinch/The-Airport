@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://btsarlqpqa5gx"]
 
-[ext_resource type="Script" uid="uid://ylace0hic8l2" path="res://Models/Doors/door_sliding.gd" id="1_sm7mt"]
+[ext_resource type="Script" uid="uid://ylace0hic8l2" path="res://Models/Doors/door_automatic.gd" id="1_sm7mt"]
 [ext_resource type="PackedScene" uid="uid://dptj4k13rh1yt" path="res://Components/interactable_component.tscn" id="2_3142t"]
 [ext_resource type="Material" uid="uid://1dh5fsbcec5" path="res://Materials/Glass_3d.tres" id="2_f6u30"]
 

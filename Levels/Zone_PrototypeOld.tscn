@@ -2,12 +2,12 @@
 
 [ext_resource type="Script" uid="uid://8u3kpt4ytdua" path="res://Levels/Scripts/Zone1_blocky.gd" id="1_x1lgy"]
 [ext_resource type="Material" uid="uid://dd4xwrwmwhmmj" path="res://Textures/Placeholders/PlaceHolder_material_1.tres" id="2_2rki1"]
-[ext_resource type="PackedScene" uid="uid://btsarlqpqa5gx" path="res://Models/Doors/door_sliding.tscn" id="2_yu5em"]
+[ext_resource type="PackedScene" uid="uid://btsarlqpqa5gx" path="res://Models/Doors/door_automatic.tscn" id="2_yu5em"]
 [ext_resource type="PackedScene" uid="uid://dbuulp5flt325" path="res://Models/Lights/spotlight_broken.tscn" id="4_i1xkl"]
 [ext_resource type="PackedScene" uid="uid://bdcj3ailm8llo" path="res://Models/Modular/wall_window.tscn" id="7_hkeit"]
 [ext_resource type="LightmapGIData" uid="uid://bwby7yragx8tn" path="res://Levels/Environments/Zone1_blocky.lmbake" id="10_ebcmu"]
 [ext_resource type="PackedScene" uid="uid://3tcx7s1g2ap6" path="res://Player/tp_player_3d.tscn" id="10_hfnqo"]
-[ext_resource type="PackedScene" uid="uid://btququ5ofujoc" path="res://UI/show_fps.tscn" id="13_i2dsm"]
+[ext_resource type="PackedScene" path="res://UI/show_fps.tscn" id="13_i2dsm"]
 [ext_resource type="PackedScene" uid="uid://c3bl8uftrj304" path="res://Models/Modular/6x_6_wall.tscn" id="14_k2uap"]
 [ext_resource type="PackedScene" uid="uid://b4gcmdrl73eq4" path="res://Models/Modular/3x_4_wall.tscn" id="15_ir6dh"]
 
