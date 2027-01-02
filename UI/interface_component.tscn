@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bfgx2gtqqtign"]
 
-[ext_resource type="Script" uid="uid://dkja14ir5wfpf" path="res://Scripts/InterfaceComponent.gd" id="1_7n5i3"]
+[ext_resource type="Script" uid="uid://dkja14ir5wfpf" path="res://Components/scripts/InterfaceComponent.gd" id="1_7n5i3"]
 
 [node name="InterfaceComponent" type="Control" unique_id=1171351070 node_paths=PackedStringArray("BlackScreen", "FpsLabel")]
 layout_mode = 3

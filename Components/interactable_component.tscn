@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dptj4k13rh1yt"]
+
+[ext_resource type="Script" uid="uid://dkf1umqo77qw2" path="res://Components/scripts/interactableComponent.gd" id="1_opbag"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_tg4w3"]
+radius = 2.0
+
+[node name="InteractableComponent" type="Area3D" unique_id=1998929076]
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("1_opbag")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=496475924]
+shape = SubResource("SphereShape3D_tg4w3")
+
+[node name="InteractLabel" type="Label3D" parent="." unique_id=1600281919]
+visible = false
+billboard = 1
+no_depth_test = true
+text = "
+"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

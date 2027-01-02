@@ -1,30 +1,25 @@
 [gd_scene format=3 uid="uid://cit7yv7o753xh"]
 
 [ext_resource type="Script" uid="uid://c3yohebc0ug1e" path="res://Models/interactables/power_controller.gd" id="1_nipda"]
+[ext_resource type="PackedScene" uid="uid://dptj4k13rh1yt" path="res://Components/interactable_component.tscn" id="2_0e3c5"]
 [ext_resource type="PackedScene" uid="uid://c0vhvsln0kntr" path="res://Items/Item_Test.tscn" id="2_b6qa4"]
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_b6qa4"]
-top_radius = 0.1
-bottom_radius = 0.1
-height = 1.5
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_nipda"]
 radius = 2.0
 
-[node name="PowerController" type="Node3D" unique_id=541232436 node_paths=PackedStringArray("Item")]
+[node name="PowerController" type="Node3D" unique_id=541232436 node_paths=PackedStringArray("InteractComponent", "Item")]
 script = ExtResource("1_nipda")
+InteractComponent = NodePath("InteractableComponent")
 Item = NodePath("Flashlight")
+
+[node name="InteractableComponent" parent="." unique_id=1998929076 instance=ExtResource("2_0e3c5")]
 
 [node name="Flashlight" parent="." unique_id=1132706006 instance=ExtResource("2_b6qa4")]
 ItemName = "Flashlight"
 ItemDesc = "Found on the ground"
 
-[node name="MeshInstance3D" parent="Flashlight" index="0" unique_id=1472375915]
-transform = Transform3D(0.9659258, -0.25881904, 0, 0.25881904, 0.9659258, 0, 0, 0, 1, 0, 0, 0)
-layers = 769
-mesh = SubResource("CylinderMesh_b6qa4")
-
 [node name="InteractRange" type="Area3D" parent="." unique_id=2127475771]
+visible = false
 collision_layer = 2
 collision_mask = 4
 
@@ -36,5 +31,8 @@ billboard = 1
 no_depth_test = true
 text = "
 "
+
+[connection signal="PlayerIn" from="InteractableComponent" to="." method="_on_interactable_component_player_in"]
+[connection signal="PlayerOut" from="InteractableComponent" to="." method="_on_interactable_component_player_out"]
 
 [editable path="Flashlight"]

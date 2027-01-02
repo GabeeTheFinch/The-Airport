@@ -9,7 +9,6 @@ var PowerIsOn: bool = true
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	InterfaceComponent.Debug_Mode = Debug_Mode
-	TurnOff()
 	pass # Replace with function body.
 
 func _unhandled_input(event: InputEvent) -> void:
