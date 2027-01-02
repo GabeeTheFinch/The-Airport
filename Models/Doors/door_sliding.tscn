@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://btsarlqpqa5gx"]
 
 [ext_resource type="Script" uid="uid://ylace0hic8l2" path="res://Models/Doors/door_sliding.gd" id="1_sm7mt"]
+[ext_resource type="PackedScene" uid="uid://dptj4k13rh1yt" path="res://Components/interactable_component.tscn" id="2_3142t"]
 [ext_resource type="Material" uid="uid://1dh5fsbcec5" path="res://Materials/Glass_3d.tres" id="2_f6u30"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_p3mdm"]
@@ -102,6 +103,8 @@ _data = {
 
 [node name="Door_sliding" type="Node3D" unique_id=1225336904 groups=["Power_Doors"]]
 script = ExtResource("1_sm7mt")
+
+[node name="InteractableComponent" parent="." unique_id=1998929076 instance=ExtResource("2_3142t")]
 
 [node name="Door1" type="StaticBody3D" parent="." unique_id=144213485]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.2, 0)

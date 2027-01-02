@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://nxugyv46dqgb"]
+
+[ext_resource type="Script" uid="uid://cch0ws5vckqn6" path="res://Models/Doors/interactable_door.gd" id="1_7rhg5"]
+[ext_resource type="PackedScene" uid="uid://dptj4k13rh1yt" path="res://Components/interactable_component.tscn" id="2_scwnk"]
+[ext_resource type="Material" uid="uid://1dh5fsbcec5" path="res://Materials/Glass_3d.tres" id="3_oa2gx"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_dcojd"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uqnyv"]
+size = Vector3(0.90000004, 2.2, 0.05)
+
+[sub_resource type="Animation" id="Animation_najjh"]
+resource_name = "Close"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Door1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.7, 0.2, 0), Vector3(0.05, 0.2, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Door2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.7, 0.2, 0), Vector3(-0.05, 0.2, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_d2u6r"]
+resource_name = "Open"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Door2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.05, 0.2, 0), Vector3(0.7, 0.2, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Door1:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.05, 0.2, 0), Vector3(-0.7, 0.2, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_q2sef"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Door2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.05, 0.2, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Door1:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.05, 0.2, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yoj0r"]
+_data = {
+&"Close": SubResource("Animation_najjh"),
+&"Open": SubResource("Animation_d2u6r"),
+&"RESET": SubResource("Animation_q2sef")
+}
+
+[node name="InteractableDoor" type="Node3D" unique_id=955704296 node_paths=PackedStringArray("Interactable") groups=["Power_Doors"]]
+script = ExtResource("1_7rhg5")
+Interactable = NodePath("InteractableComponent")
+
+[node name="InteractableComponent" parent="." unique_id=1998929076 instance=ExtResource("2_scwnk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+
+[node name="Door1" type="StaticBody3D" parent="." unique_id=1982474607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.2, 0)
+collision_layer = 2
+collision_mask = 4
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Door1" unique_id=1354221406]
+transform = Transform3D(0.9, 0, 0, 0, 2.2, 0, 0, 0, 0.048, -0.5, 0.9, 0)
+mesh = SubResource("BoxMesh_dcojd")
+surface_material_override/0 = ExtResource("3_oa2gx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door1" unique_id=183769524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.9, 0)
+shape = SubResource("BoxShape3D_uqnyv")
+
+[node name="Door2" type="StaticBody3D" parent="." unique_id=849226810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0.2, 0)
+collision_layer = 2
+collision_mask = 4
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Door2" unique_id=1813580129]
+transform = Transform3D(0.9, 0, 0, 0, 2.2, 0, 0, 0, 0.048, 0.5, 0.9, 0)
+mesh = SubResource("BoxMesh_dcojd")
+surface_material_override/0 = ExtResource("3_oa2gx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door2" unique_id=680992385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.9, -2.23517e-08)
+shape = SubResource("BoxShape3D_uqnyv")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=63683863]
+libraries/ = SubResource("AnimationLibrary_yoj0r")
+
+[connection signal="Interacted" from="InteractableComponent" to="." method="_on_interactable_component_interacted"]
+[connection signal="PlayerIn" from="InteractableComponent" to="." method="_on_interactable_component_player_in"]
+[connection signal="PlayerOut" from="InteractableComponent" to="." method="_on_interactable_component_player_out"]

@@ -5,6 +5,7 @@ var IsIn : bool = false
 
 signal PlayerIn(Player : PlayerCharacter)
 signal PlayerOut(Player : PlayerCharacter)
+signal Interacted
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -14,6 +15,10 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+
+func _unhandled_input(event: InputEvent) -> void:
+	if Input.is_action_just_pressed("Action_Use") and IsIn :
+		Interacted.emit()
 
 func _on_body_entered(body: Node3D) -> void:
 	if body is PlayerCharacter :
