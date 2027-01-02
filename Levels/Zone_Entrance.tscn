@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://bkr1sdyy6js2o"]
 
 [ext_resource type="Script" uid="uid://bs46p4d31hkdc" path="res://Levels/Scripts/node_3d.gd" id="1_0xm8w"]
+[ext_resource type="PackedScene" uid="uid://dr24wq62ia8gx" path="res://Items/flashlight.tscn" id="2_4xxhd"]
 [ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment_Outside.tscn" id="2_n5ngo"]
 [ext_resource type="Script" uid="uid://dbp3side4hbn" path="res://Scripts/System_Raid.gd" id="3_wrt0n"]
 [ext_resource type="LightmapGIData" uid="uid://c4g1ritt8eai2" path="res://Levels/Environments/node_3d.lmbake" id="4_4xxhd"]
@@ -507,6 +508,9 @@ size = Vector2(400, 400)
 
 [node name="Zone_Entrance" type="Node3D" unique_id=1189904301]
 script = ExtResource("1_0xm8w")
+
+[node name="Flashlight" parent="." unique_id=98500929 instance=ExtResource("2_4xxhd")]
+transform = Transform3D(-4.222196e-08, 0.9659258, 0.25881904, -1, -4.371139e-08, 0, 1.131334e-08, -0.25881904, 0.9659258, 0, 0.031091474, -7.8999996)
 
 [node name="TP-Player3D" parent="." unique_id=272946392 instance=ExtResource("5_553av")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0, -15.2)

@@ -36,19 +36,6 @@ fill_to = Vector2(0, 0)
 [sub_resource type="World3D" id="World3D_qf0od"]
 environment = ExtResource("6_qf0od")
 
-[sub_resource type="CylinderMesh" id="CylinderMesh_k0eh3"]
-top_radius = 0.1
-bottom_radius = 0.1
-height = 1.5
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_k0eh3"]
-radius = 0.1
-height = 0.5
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_qf0od"]
-top_radius = 0.1
-bottom_radius = 0.2
-
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_qiuoc"]
 radius = 0.1
 height = 1.0
@@ -209,26 +196,13 @@ light_energy = 0.0
 ItemName = "Flashlight"
 ItemDesc = "Flashlight found on the ground"
 
-[node name="MeshInstance3D" parent="ItemVisualContainer/SubViewportContainer/SubViewport/Flash" index="0" unique_id=1472375915]
-transform = Transform3D(0.9659258, -0.25881904, 0, 0.25881904, 0.9659258, 0, 0, 0, 1, 0, 0, 0)
-visible = false
-mesh = SubResource("CylinderMesh_k0eh3")
-
 [node name="Meds" parent="ItemVisualContainer/SubViewportContainer/SubViewport" unique_id=1632733976 instance=ExtResource("3_k0eh3")]
 ItemName = "Meds"
 ItemDesc = "Pills that can be used to heal"
 
-[node name="MeshInstance3D" parent="ItemVisualContainer/SubViewportContainer/SubViewport/Meds" index="0" unique_id=1472375915]
-visible = false
-mesh = SubResource("CapsuleMesh_k0eh3")
-
 [node name="Weapon" parent="ItemVisualContainer/SubViewportContainer/SubViewport" unique_id=2023862973 instance=ExtResource("3_k0eh3")]
 ItemName = "Pipe"
 ItemDesc = "Weak but better than nothing"
-
-[node name="MeshInstance3D" parent="ItemVisualContainer/SubViewportContainer/SubViewport/Weapon" index="0" unique_id=1472375915]
-visible = false
-mesh = SubResource("CylinderMesh_qf0od")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="ItemVisualContainer/SubViewportContainer/SubViewport" unique_id=459945545]
 visible = false

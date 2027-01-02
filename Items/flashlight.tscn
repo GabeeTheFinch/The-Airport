@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dr24wq62ia8gx"]
+
+[ext_resource type="Script" uid="uid://dnprm8p5pain1" path="res://Items/scripts/flashlight.gd" id="1_7anw7"]
+[ext_resource type="Texture2D" uid="uid://c8wmvrd56dctl" path="res://Textures/lights/Projector_Flashlight.png" id="1_k66ab"]
+[ext_resource type="Script" uid="uid://cads22ppa7n3l" path="res://Components/scripts/ItemComponent.gd" id="1_l1gxu"]
+[ext_resource type="PackedScene" uid="uid://dptj4k13rh1yt" path="res://Components/interactable_component.tscn" id="2_yfv4l"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_yfv4l"]
+top_radius = 0.04
+bottom_radius = 0.04
+height = 0.4
+
+[node name="Flashlight" type="Node3D" unique_id=98500929 node_paths=PackedStringArray("Item")]
+script = ExtResource("1_7anw7")
+Item = NodePath("ItemComponent")
+
+[node name="InteractableComponent" parent="." unique_id=1998929076 instance=ExtResource("2_yfv4l")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1476802541]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1427542080]
+mesh = SubResource("CylinderMesh_yfv4l")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="StaticBody3D/MeshInstance3D" unique_id=1255496094]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.2, 0)
+light_energy = 7.0
+light_projector = ExtResource("1_k66ab")
+light_size = 0.2
+light_bake_mode = 0
+shadow_enabled = true
+spot_range = 30.0
+
+[node name="ItemComponent" type="Node" parent="." unique_id=405069302 node_paths=PackedStringArray("ItemModel")]
+script = ExtResource("1_l1gxu")
+ItemName = "Flashlight"
+ItemDesc = "Found on the ground"
+ItemModel = NodePath("../StaticBody3D/MeshInstance3D")
+metadata/_custom_type_script = "uid://cads22ppa7n3l"
+
+[connection signal="Interacted" from="InteractableComponent" to="." method="_on_interactable_component_interacted"]
+[connection signal="PlayerIn" from="InteractableComponent" to="." method="_on_interactable_component_player_in"]
+[connection signal="PlayerOut" from="InteractableComponent" to="." method="_on_interactable_component_player_out"]

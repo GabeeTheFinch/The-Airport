@@ -22,8 +22,6 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func _on_body_entered(body: Node3D) -> void:
 	if body is PlayerCharacter :
-		print("entered")
-		print(InteractLabel.text)
 		IsIn = true
 		InteractLabel.show()
 		PlayerIn.emit(body)
@@ -33,7 +31,6 @@ func _on_body_entered(body: Node3D) -> void:
 
 func _on_body_exited(body: Node3D) -> void:
 	if body is PlayerCharacter :
-		print("exited")
 		InteractLabel.hide()
 		IsIn = false
 		PlayerOut.emit(body)

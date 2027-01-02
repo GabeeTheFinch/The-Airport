@@ -1,19 +1,14 @@
 extends Node3D
 
 @onready var interact_label: Label3D = $Label3D
-@onready var interact_range: Area3D = $InteractRange
-@onready var interact_range_shape: CollisionShape3D = $InteractRange/CollisionShape3D
 @export var OffText : String = "E to turn off"
 @export var OnText : String = "E to turn on"
 @export var InteractComponent : InteractableComponent
 @export var GoodSound : AudioStreamPlayer3D
 @export var Can_Interact: bool = true
-#@export var interact_text: String = "E to interact"
-@export var Item : ItemComponent
 
 var PowerIsOn : bool = false
 var IsIn : bool = false
-var FlashlightGiven : bool = false
 var Character : PlayerCharacter
 
 signal Interacted
@@ -39,16 +34,7 @@ func Interact() -> void:
 		TurnOff()
 	else :
 		TurnOn()
-	if not FlashlightGiven and Item:
-		GiveFlashLight()
-	print("INTERACTED")
-	pass
 
-func GiveFlashLight() -> void:
-	var Newitem = Item.duplicate()
-	Character.Inventory_Component.AddItem(Newitem)
-	Character.Controller_Component.Can_Use_Light = true
-	FlashlightGiven = true
 
 func TurnOff():
 	InteractComponent.InteractLabel.text = OnText

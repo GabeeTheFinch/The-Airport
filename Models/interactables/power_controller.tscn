@@ -2,29 +2,12 @@
 
 [ext_resource type="Script" uid="uid://c3yohebc0ug1e" path="res://Models/interactables/power_controller.gd" id="1_nipda"]
 [ext_resource type="PackedScene" uid="uid://dptj4k13rh1yt" path="res://Components/interactable_component.tscn" id="2_0e3c5"]
-[ext_resource type="PackedScene" uid="uid://c0vhvsln0kntr" path="res://Items/Item_Test.tscn" id="2_b6qa4"]
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_nipda"]
-radius = 2.0
-
-[node name="PowerController" type="Node3D" unique_id=541232436 node_paths=PackedStringArray("InteractComponent", "Item")]
+[node name="PowerController" type="Node3D" unique_id=541232436 node_paths=PackedStringArray("InteractComponent")]
 script = ExtResource("1_nipda")
 InteractComponent = NodePath("InteractableComponent")
-Item = NodePath("Flashlight")
 
 [node name="InteractableComponent" parent="." unique_id=1998929076 instance=ExtResource("2_0e3c5")]
-
-[node name="Flashlight" parent="." unique_id=1132706006 instance=ExtResource("2_b6qa4")]
-ItemName = "Flashlight"
-ItemDesc = "Found on the ground"
-
-[node name="InteractRange" type="Area3D" parent="." unique_id=2127475771]
-visible = false
-collision_layer = 2
-collision_mask = 4
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractRange" unique_id=594551640]
-shape = SubResource("SphereShape3D_nipda")
 
 [node name="Label3D" type="Label3D" parent="." unique_id=1617172516]
 billboard = 1
@@ -34,5 +17,3 @@ text = "
 
 [connection signal="PlayerIn" from="InteractableComponent" to="." method="_on_interactable_component_player_in"]
 [connection signal="PlayerOut" from="InteractableComponent" to="." method="_on_interactable_component_player_out"]
-
-[editable path="Flashlight"]

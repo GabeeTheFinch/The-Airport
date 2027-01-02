@@ -78,11 +78,22 @@ func _unhandled_input(event: InputEvent) -> void:
 		Next()
 
 func AddItem(Item : ItemComponent) -> void:
-	InventoryItems.append(Item)
-	if not CheckModel(Item):
-		SubViewPortItem.add_child(Item)
-	ItemAdded.emit(Item)
-	Item.ItemModel.hide()
+	var NewItem = Item.duplicate()
+	var NewModel = NewItem.ItemModel.duplicate()
+	InventoryItems.append(NewItem)
+	SubViewPortItem.add_child(NewItem)
+	NewItem.add_child(NewModel)
+	NewItem.ItemModel = NewModel
+	
+	NewModel.set_layer_mask_value(1, false)
+	NewModel.set_layer_mask_value(9, true)
+	NewModel.rotation.z += 15
+	
+	if CheckModel(NewItem) :
+		print("wowzie")
+		
+	ItemAdded.emit(NewItem)
+	NewItem.ItemModel.hide()
 	pass
 
 func Load() -> void:
@@ -92,11 +103,13 @@ func Load() -> void:
 	ItemDesc.text = InventoryItems[current].ItemDesc
 
 func CheckModel(Item : ItemComponent):
-	if not Item.ItemModel :
+	if not Item.ItemModel:
 		var DebugModel = ErrorModel.duplicate()
 		Item.add_child(DebugModel)
 		Item.ItemModel = DebugModel
 		return false
+	else :
+		return true
 
 func Next() -> void:
 	ButtonSound.play()
@@ -106,18 +119,14 @@ func Next() -> void:
 	current += 1
 	if current < InventoryItems.size() :
 		CheckModel(InventoryItems[current])
-		print(current)
 		InventoryItems[current].ItemModel.show()
 		ItemName.text = InventoryItems[current].ItemName
 		ItemDesc.text = InventoryItems[current].ItemDesc
 	else :
-		print("Current not existent, reseting")
 		current = 0
-		CheckModel(InventoryItems[current])
 		InventoryItems[current].ItemModel.show()
 		ItemName.text = InventoryItems[current].ItemName
 		ItemDesc.text = InventoryItems[current].ItemDesc
-		print(current)
 	await MoveIn(1)
 	CanSwitch = true
 	pass
