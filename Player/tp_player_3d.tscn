@@ -3,10 +3,10 @@
 [ext_resource type="PackedScene" uid="uid://qaadlrolvl8u" path="res://Player/Models/Placeholders/ual_1_standard.tscn" id="1_evukk"]
 [ext_resource type="Script" uid="uid://cvqnqv0mt4adw" path="res://Player/scripts/PlayerCharacter.gd" id="1_svflk"]
 [ext_resource type="PackedScene" uid="uid://klyjk4bdx8fx" path="res://UI/inventory.tscn" id="2_ay2yp"]
-[ext_resource type="Script" uid="uid://boekiy3i0at58" path="res://Player/scripts/ControllerComponent.gd" id="3_bquxj"]
-[ext_resource type="Script" uid="uid://cfeelcf22t4li" path="res://Player/scripts/HealthPlayerComponent.gd" id="3_svflk"]
+[ext_resource type="Script" uid="uid://boekiy3i0at58" path="res://Components/scripts/ControllerComponent.gd" id="3_bquxj"]
+[ext_resource type="Script" uid="uid://cfeelcf22t4li" path="res://Components/scripts/HealthPlayerComponent.gd" id="3_svflk"]
 [ext_resource type="Shader" uid="uid://bgthg78vhdom" path="res://shaders/BloodEffect.gdshader" id="5_ay2yp"]
-[ext_resource type="Script" uid="uid://cq05bumhsv4tb" path="res://Scripts/AnimationComponent.gd" id="6_jy18y"]
+[ext_resource type="Script" uid="uid://cq05bumhsv4tb" path="res://Components/scripts/AnimationComponent.gd" id="6_jy18y"]
 [ext_resource type="AudioStream" uid="uid://cbiwefo6c5g" path="res://Audio/Music/Intro.WAV" id="8_jy18y"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_d7dne"]
