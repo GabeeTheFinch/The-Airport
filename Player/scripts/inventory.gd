@@ -14,6 +14,7 @@ class_name InventoryComponent extends Control
 @onready var Music : AudioStreamPlayer = $Music
 @onready var ButtonSound : AudioStreamPlayer = $ButtonSound
 @onready var SubViewPortItem : SubViewport = $ItemVisualContainer/SubViewportContainer/SubViewport
+@onready var ErrorModel : Node3D = $ItemVisualContainer/SubViewportContainer/SubViewport/ERROR
 @export var InventoryItems : Array[ItemComponent] = []
 
 var CanSwitch : bool = true
@@ -78,14 +79,24 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func AddItem(Item : ItemComponent) -> void:
 	InventoryItems.append(Item)
+	if not CheckModel(Item):
+		SubViewPortItem.add_child(Item)
 	ItemAdded.emit(Item)
 	Item.ItemModel.hide()
 	pass
 
 func Load() -> void:
+	CheckModel(InventoryItems[current])
 	InventoryItems[current].ItemModel.show()
 	ItemName.text = InventoryItems[current].ItemName
 	ItemDesc.text = InventoryItems[current].ItemDesc
+
+func CheckModel(Item : ItemComponent):
+	if not Item.ItemModel :
+		var DebugModel = ErrorModel.duplicate()
+		Item.add_child(DebugModel)
+		Item.ItemModel = DebugModel
+		return false
 
 func Next() -> void:
 	ButtonSound.play()
@@ -94,6 +105,7 @@ func Next() -> void:
 	InventoryItems[current].ItemModel.hide()
 	current += 1
 	if current < InventoryItems.size() :
+		CheckModel(InventoryItems[current])
 		print(current)
 		InventoryItems[current].ItemModel.show()
 		ItemName.text = InventoryItems[current].ItemName
@@ -101,6 +113,7 @@ func Next() -> void:
 	else :
 		print("Current not existent, reseting")
 		current = 0
+		CheckModel(InventoryItems[current])
 		InventoryItems[current].ItemModel.show()
 		ItemName.text = InventoryItems[current].ItemName
 		ItemDesc.text = InventoryItems[current].ItemDesc

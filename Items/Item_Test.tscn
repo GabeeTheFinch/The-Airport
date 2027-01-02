@@ -1,16 +1,8 @@
 [gd_scene format=3 uid="uid://c0vhvsln0kntr"]
 
 [ext_resource type="Script" uid="uid://cads22ppa7n3l" path="res://Scripts/ItemComponent.gd" id="1_7iv5n"]
-[ext_resource type="Material" uid="uid://dn6qdnm2qjseh" path="res://Textures/Placeholders/TiledTest1.tres" id="2_twjsl"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_p6fvv"]
 
 [node name="ItemComponent" type="Node" unique_id=1132706006 node_paths=PackedStringArray("ItemModel")]
 script = ExtResource("1_7iv5n")
-ItemModel = NodePath("MeshInstance3D")
+ItemModel = NodePath("")
 metadata/_custom_type_script = "uid://cads22ppa7n3l"
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1472375915]
-layers = 256
-mesh = SubResource("BoxMesh_p6fvv")
-surface_material_override/0 = ExtResource("2_twjsl")

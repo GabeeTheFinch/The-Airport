@@ -1,0 +1,1145 @@
+[gd_scene format=4 uid="uid://cgarqus7i86ta"]
+
+[ext_resource type="PackedScene" uid="uid://ewgnuks0fyd4" path="res://Levels/Environments/environment_Outside.tscn" id="1_4csre"]
+[ext_resource type="PackedScene" uid="uid://3tcx7s1g2ap6" path="res://Player/tp_player_3d.tscn" id="1_srhe5"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_4csre"]
+_surfaces = [{
+"aabb": AABB(-0.05, 0, -0.10104078, 0.1, 2.7010407, 1.2727923),
+"attribute_data": PackedByteArray("AACAPwAAAAAeT1A9AAAAAAAAgD8AAIA/AACAPwAAgD8eT1A9AAAAAHTX2z3JX+c+AACAPwAAgD9019s9yV/nPrYOHz0AAIA/AACAPwAAAAAAAAAAAAAAAAAAgD8AAIA/AACAPwAAgD8AAIA/tg4fPQAAAAAAAIA/AACAPwAAAAAAAAAADvtyPwAAgD8O+3I/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAAAAAAAAAAAAAAAAAAAAO+3I/AAAAAAAAgD8AAIA/tg4fPQAAAAC2Dh89AACAPwAAgD8AAIA/AAAAALYOHz0AAAAAAACAPwAAgD8AAAAAAAAAAB5PUD0AAIA/AACAPwAAgD+2Dh89AAAAAAAAAAAAAAAAHk9QPQAAgD8AAAAAAAAAAAAAAAAAAIA/AACAPwAAAAAAAAAAAAAAAAAAgD+Vybg+AACAPwAAgD8AAIA/lcm4PgAAAAAAAAAAAAAAAAAAAAAqMmc/AACAPwAAgD8AAIA/AACAPwAAAAA2myM/AAAAADabIz8AAIA/AACAPwAAAAAAAAAAAAAAAAAAgD8AAIA/AAAAAAAAgD8qMmc/AACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAgD8qMmc/AAAAAAAAgD8AAIA/AACAPwAAAAAAAAAAAACAPwAAAAA2myM/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAKjJnPwAAgD8qMmc/AACAPwAAgD8AAIA/NpsjP0DLdj8zQW0/AACAPwAAgD9Ay3Y/M0FtPwAAAAAAAAAAAAAAAAAAAABAy3Y/M0FtP6IqYD/68GA+AAAAAAAAAACiKmA/+vBgPioyZz8AAAAAAACAPwAAgD8AAAAAAAAAAAAAAAAAAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAAAAAAAAAAAAAAAAAIA/"),
+"format": 34359738391,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 90,
+"vertex_data": PackedByteArray("zcxMvQAAAADMzEy9zcxMvXJiwj/MzEy9zcxMvQAAAACamRk+zcxMvQAAAACamRk+zcxMvXJiwj/MzEy9zcxMvdvQtj8QZiU9zcxMvQAAAACamRk+zcxMvdvQtj8QZiU9zcxMvd7YxD+amRk+zcxMvQAAAADMzEy9zcxMvQAAAACamRk+zcxMPQAAAADMzEy9zcxMvQAAAACamRk+zcxMvd7YxD+amRk+zcxMPQAAAACamRk+zcxMvQAAAADMzEy9zcxMPXJiwj/MzEy9zcxMvXJiwj/MzEy9zcxMvQAAAACamRk+zcxMPQAAAACamRk+zcxMPQAAAADMzEy9zcxMvQAAAADMzEy9zcxMPQAAAADMzEy9zcxMPXJiwj/MzEy9zcxMPQAAAACamRk+zcxMvd7YxD+amRk+zcxMPd7YxD+amRk+zcxMPQAAAADMzEy9zcxMPQAAAACamRk+zcxMPd7YxD+amRk+zcxMPQAAAADMzEy9zcxMPc3MzD+amRk+zcxMPXJiwj/MzEy9zcxMPQAAAADMzEy9zcxMPd7YxD+amRk+zcxMPc3MzD+amRk+zcxMPXJiwj/MzEy9zcxMPc3MzD+amRk+zcxMPc3MzD/MzEy9zcxMvfPqyD947s69zcxMvdrdLEDc4YM/zcxMvXJiwj/MzEy9zcxMvdvQtj8QZiU9zcxMvXJiwj/MzEy9zcxMvdrdLEDc4YM/zcxMvdrdLEDc4YM/zcxMvd7YxD+amRk+zcxMvdvQtj8QZiU9zcxMvfPqyD947s69zcxMvXJiwj/MzEy9zcxMPXJiwj/MzEy9zcxMvfPqyD947s69zcxMPfPqyD947s69zcxMvdrdLEDc4YM/zcxMvc7QI0D0+5U/zcxMvd7YxD+amRk+zcxMvdrdLEDc4YM/zcxMvc7QI0D0+5U/zcxMPc7QI0D0+5U/zcxMvd7YxD+amRk+zcxMvc7QI0D0+5U/zcxMvdrdLEDc4YM/zcxMPc7QI0D0+5U/zcxMvfPqyD947s69zcxMPXJiwj/MzEy9zcxMPfPqyD947s69zcxMPc7QI0D0+5U/zcxMPd7YxD+amRk+zcxMvd7YxD+amRk+zcxMPfPqyD947s69zcxMPXJiwj/MzEy9zcxMPc3MzD/MzEy9zcxMPfPqyD947s69zcxMPc3MzD/MzEy9zcxMPc7QI0D0+5U/zcxMPc7QI0D0+5U/zcxMPc3MzD/MzEy9zcxMPc3MzD+amRk+zcxMPc7QI0D0+5U/zcxMPc3MzD+amRk+zcxMPd7YxD+amRk+zcxMvdrdLEDc4YM/zcxMPfPqyD947s69zcxMPdrdLEDc4YM/zcxMvdrdLEDc4YM/zcxMPdrdLEDc4YM/zcxMPc7QI0D0+5U/zcxMPfPqyD947s69zcxMPc7QI0D0+5U/zcxMPdrdLEDc4YM/AAD/f/9//n8AAP9//3/+fwAA/3//f/5/AAD/f/9//n8AAP9//3/+fwAA/3//f/5/AAD/f/9//n8AAP9//3/+fwAA/3//f/5//38AAP//AAD/fwAA//8AAP9/AAD//wAA/3//fwAA/z//f/9/AAD/P/9//38AAP8//////wAA/z//////AAD/P/////8AAP8//38AAP//AAD/fwAA//8AAP9/AAD//wAA/////wAA/z//////AAD/P/////8AAP8//3//fwAA/z//f/9/AAD/P/9//38AAP8/////f/9//n////9//3/+f////3//f/5/////f/9//n////9//3/+f////3//f/5/////f/9//n////9//3/+f////3//f/5/////f/9//n////9//3/+f////3//f/5/AAD/f/+//n8AAP9//7/+fwAA/3//v/5/AAD/f/+//n8AAP9//7/+fwAA/3//v/5/AAD/f/+//n8AAP9//7/+fwAA/3//v/5//78AAP+/AAD/vwAA/78AAP+/AAD/vwAA/7///wAA/z//v///AAD/P/+///8AAP8/AAD/f/+//n8AAP9//7/+fwAA/3//v/5//3//PwAA/z//f/8/AAD/P/9//z8AAP8//3//v/+/AAD/f/+//78AAP9//7//vwAA/78AAP+/AAD/vwAA/78AAP+/AAD/vwAA/3//PwAA/z//f/8/AAD/P/9//z8AAP8/////f/+//n////9//7/+f////3//v/5/////f/+//n////9//7/+f////3//v/5/////f/+//n////9//7/+f////3//v/5/////f/+//n////9//7/+f////3//v/5//7///wAA/z//v///AAD/P/+///8AAP8//3//v/+/AAD/f/+//78AAP9//7//vwAA////f/+//n////9//7/+f////3//v/5/")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_af7da"]
+lightmap_size_hint = Vector2i(2446, 2058)
+_surfaces = [{
+"aabb": AABB(-50, -0.5, -25.5, 100, 1, 50.474827),
+"attribute_data": PackedByteArray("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"),
+"format": 34359742519,
+"index_count": 264,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAwAEAAEABAAFAAEABQAGAAEABgAHAAEACAAJAAoACAAKAAsACwAMAA0ADQAOAA8ADwAQABEAEgATABQAFAAVABYAFgAXABgAGAAZABoACgAJABsACwAKAAwADQAMAA4ADwAOABAAEQAQABwAFAATABUAFgAVABcAGAAXABkAGgAZAB0AHgAfACAAIQAfACIAIwAfACQAJQAfACYAJwAfACgAKQAfACoAKwAfACwALQAfAC4ALwAfADAAMQAfADIAMwAfADQANQABADYANgABADcANwABADgAOQA4AAEABwA6AAEAOgA7AAEAOwA8AAEAPAA9AAEAPQA+AAEAPgA/AAEAPwA5AAEAQABBAEIAQABDAEQAQwBFAEYAGgAdAEcASABJAEoASgBLAEwATQBOAE8ARQBPAFAATABRAE0AQABSAEEAQABEAFIAQwBGAEQAHQBTAEcASgBJAEsATABLAFEATwBOAFAARQBQAEYATQBRAE4AVAAfAFUAVgBXAB8AWABZAB8AWgAfAFsAXABdAB8AXgAfAF8AYABhAGIAYwBkAGUAZABmAGUAZwBoAGkAagBrAGwAYgBhAG0AbgBvAHAAcABvAHEAawByAGwAZQBmAHMAdABlAHMAdQB2AHcAeAB5AHoAaQBoAHsAbwB8AH0AbwB9AHEAdQB3AH4AeAB6AH8A"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 128,
+"vertex_data": PackedByteArray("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AID//////z8AgP//////PwCA//////8/AID//////z8AgP//////PwCA//////8/AID//////z8AgP//////PwCA//////8/AID//////z8AgP//////PwCA//////8/AID//////z8AgP//////PwCA//////8/AID//////z8AgP//////PwCA//////8/AID//////z8AgP//////PwCAAAD///8/AIAAAP///z8AgAAA////PwCAAAD///8/AIAAAP///z8AgAAA////PwCAAAD///8/AIAAAP///z8AgAAA////PwCAAAD///8/AIAAAP///z9V7P9/Vmz/v231/39tdf+/bfX/f211/7/I2v9/yFr/v2rf/39qX/+/GM7/fxlO/78u0v9/LlL/vyqM/38oDP+/Koz/fygM/787kv9/OhL/v+6c/3/vHP+/xaH/f8Mh/7+qqv9/qyr/v9W2/3/WNv+/ubr/f7k6/79jwv9/Y0L/vz7G/38/Rv+/2q7/f9ou/79V7P9/Vmz/vzuS/386Ev+/AID//////z8AgP//////PwCA//////8/AID//////z8AgP//////PwCA//////8/AID//////z8AgP//////PwCA//////8/AID//////z8AgP//////PwCA//////8/AAAAgP9//n8AAACA/3/+fwAAAID/f/5/AIAAAP//AAAAgAAA//8AAACAAAD//wAAAIAAAP//AAD/////AAD/P/////8AAP8//////wAA/z//f/9/AAD/P/9//38AAP8//3//fwAA/z8AAACA/3/+fwCA/////wAAAID/////AAAAgP////8AAACA/////wAA/3//fwAA/z8AgAAA//8AAACAAAD//wAA//8AgP9//n///wCA/3/+f///AID/f/5//3//fwAA/z//f/9/AAD/P/9//38AAP8//////wAA/z8AgP////8AAACA/////wAA//8AgP9//n//f/9/AAD/Pw==")
+}]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4csre"]
+data = PackedVector3Array(-24.899399, -0.5, 2.241, 24.955, -0.5, 0.5, -24.899399, -0.5, 0.5, -24.899399, -0.5, 2.241, -24.0991, -0.5, 6.6509, 24.955, -0.5, 0.5, -24.0991, -0.5, 6.6509, -22.524199, -0.5, 10.847099, 24.955, -0.5, 0.5, -22.524199, -0.5, 10.847099, -20.225399, -0.5, 14.6946, 24.955, -0.5, 0.5, -20.225399, -0.5, 14.6946, -17.2766, -0.5, 18.069899, 24.955, -0.5, 0.5, -17.2766, -0.5, 18.069899, -13.7724, -0.5, 20.8643, 24.955, -0.5, 0.5, -24.899399, -0.5, 2.241, -24.899399, -0.5, 0.5, -24.899399, 0.5, 2.241, -24.899399, -0.5, 2.241, -24.899399, 0.5, 2.241, -24.0991, -0.5, 6.6509, -24.0991, -0.5, 6.6509, -24.0991, 0.5, 6.6509, -22.524199, -0.5, 10.847099, -22.524199, -0.5, 10.847099, -22.524199, 0.5, 10.847099, -20.225399, -0.5, 14.6946, -20.225399, -0.5, 14.6946, -20.225399, 0.5, 14.6946, -17.2766, -0.5, 18.069899, -17.2766, -0.5, 18.069899, -17.2766, 0.5, 18.069899, -13.7724, -0.5, 20.8643, -13.7724, -0.5, 20.8643, -13.7724, 0.5, 20.8643, -9.8256, -0.5, 22.9882, -9.8256, -0.5, 22.9882, -9.8256, 0.5, 22.9882, -5.5629997, -0.5, 24.3732, -5.5629997, -0.5, 24.3732, -5.5629997, 0.5, 24.3732, -1.1215999, -0.5, 24.9748, -24.899399, 0.5, 2.241, -24.899399, -0.5, 0.5, -24.899399, 0.5, 0.5, -24.0991, -0.5, 6.6509, -24.899399, 0.5, 2.241, -24.0991, 0.5, 6.6509, -22.524199, -0.5, 10.847099, -24.0991, 0.5, 6.6509, -22.524199, 0.5, 10.847099, -20.225399, -0.5, 14.6946, -22.524199, 0.5, 10.847099, -20.225399, 0.5, 14.6946, -17.2766, -0.5, 18.069899, -20.225399, 0.5, 14.6946, -17.2766, 0.5, 18.069899, -13.7724, -0.5, 20.8643, -17.2766, 0.5, 18.069899, -13.7724, 0.5, 20.8643, -9.8256, -0.5, 22.9882, -13.7724, 0.5, 20.8643, -9.8256, 0.5, 22.9882, -5.5629997, -0.5, 24.3732, -9.8256, 0.5, 22.9882, -5.5629997, 0.5, 24.3732, -1.1215999, -0.5, 24.9748, -5.5629997, 0.5, 24.3732, -1.1215999, 0.5, 24.9748, -24.899399, 0.5, 2.241, -24.899399, 0.5, 0.5, -24.0991, 0.5, 6.6509, -24.0991, 0.5, 6.6509, -24.899399, 0.5, 0.5, -22.524199, 0.5, 10.847099, -22.524199, 0.5, 10.847099, -24.899399, 0.5, 0.5, -20.225399, 0.5, 14.6946, -20.225399, 0.5, 14.6946, -24.899399, 0.5, 0.5, -17.2766, 0.5, 18.069899, -17.2766, 0.5, 18.069899, -24.899399, 0.5, 0.5, -13.7724, 0.5, 20.8643, -13.7724, 0.5, 20.8643, -24.899399, 0.5, 0.5, -9.8256, 0.5, 22.9882, -9.8256, 0.5, 22.9882, -24.899399, 0.5, 0.5, -5.5629997, 0.5, 24.3732, -5.5629997, 0.5, 24.3732, -24.899399, 0.5, 0.5, -1.1215999, 0.5, 24.9748, -1.1215999, 0.5, 24.9748, -24.899399, 0.5, 0.5, 3.3558, 0.5, 24.773699, 7.7254, 0.5, 23.7764, -24.899399, 0.5, 0.5, 11.8467, 0.5, 22.0149, 3.3558, 0.5, 24.773699, -24.899399, 0.5, 0.5, 7.7254, 0.5, 23.7764, 24.5982, -0.5, 4.4639, 24.955, -0.5, 0.5, 23.4059, -0.5, 8.7844, 23.4059, -0.5, 8.7844, 24.955, -0.5, 0.5, 21.461199, -0.5, 12.822499, 21.461199, -0.5, 12.822499, 24.955, -0.5, 0.5, 18.8268, -0.5, 16.4485, 15.587199, -0.5, 19.5458, 18.8268, -0.5, 16.4485, 24.955, -0.5, 0.5, -13.7724, -0.5, 20.8643, -9.8256, -0.5, 22.9882, 24.955, -0.5, 0.5, -9.8256, -0.5, 22.9882, -5.5629997, -0.5, 24.3732, 24.955, -0.5, 0.5, -5.5629997, -0.5, 24.3732, -1.1215999, -0.5, 24.9748, 24.955, -0.5, 0.5, -1.1215999, -0.5, 24.9748, 3.3558, -0.5, 24.773699, 24.955, -0.5, 0.5, 3.3558, -0.5, 24.773699, 7.7254, -0.5, 23.7764, 24.955, -0.5, 0.5, 7.7254, -0.5, 23.7764, 11.8467, -0.5, 22.0149, 24.955, -0.5, 0.5, 11.8467, -0.5, 22.0149, 15.587199, -0.5, 19.5458, 24.955, -0.5, 0.5, 24.5982, -0.5, 4.4639, 24.955, 0.5, 0.5, 24.955, -0.5, 0.5, 24.5982, -0.5, 4.4639, 23.4059, -0.5, 8.7844, 23.4059, 0.5, 8.7844, 23.4059, -0.5, 8.7844, 21.461199, -0.5, 12.822499, 21.461199, 0.5, 12.822499, -1.1215999, -0.5, 24.9748, -1.1215999, 0.5, 24.9748, 3.3558, -0.5, 24.773699, 3.3558, -0.5, 24.773699, 3.3558, 0.5, 24.773699, 7.7254, -0.5, 23.7764, 7.7254, -0.5, 23.7764, 7.7254, 0.5, 23.7764, 11.8467, -0.5, 22.0149, 15.587199, -0.5, 19.5458, 15.587199, 0.5, 19.5458, 18.8268, -0.5, 16.4485, 21.461199, -0.5, 12.822499, 18.8268, -0.5, 16.4485, 18.8268, 0.5, 16.4485, 11.8467, -0.5, 22.0149, 11.8467, 0.5, 22.0149, 15.587199, -0.5, 19.5458, 24.5982, -0.5, 4.4639, 24.5982, 0.5, 4.4639, 24.955, 0.5, 0.5, 24.5982, -0.5, 4.4639, 23.4059, 0.5, 8.7844, 24.5982, 0.5, 4.4639, 23.4059, -0.5, 8.7844, 21.461199, 0.5, 12.822499, 23.4059, 0.5, 8.7844, -1.1215999, 0.5, 24.9748, 3.3558, 0.5, 24.773699, 3.3558, -0.5, 24.773699, 7.7254, -0.5, 23.7764, 3.3558, 0.5, 24.773699, 7.7254, 0.5, 23.7764, 11.8467, -0.5, 22.0149, 7.7254, 0.5, 23.7764, 11.8467, 0.5, 22.0149, 18.8268, -0.5, 16.4485, 15.587199, 0.5, 19.5458, 18.8268, 0.5, 16.4485, 21.461199, -0.5, 12.822499, 18.8268, 0.5, 16.4485, 21.461199, 0.5, 12.822499, 15.587199, -0.5, 19.5458, 11.8467, 0.5, 22.0149, 15.587199, 0.5, 19.5458, 24.5982, 0.5, 4.4639, -24.899399, 0.5, 0.5, 24.955, 0.5, 0.5, 24.5982, 0.5, 4.4639, 23.4059, 0.5, 8.7844, -24.899399, 0.5, 0.5, 21.461199, 0.5, 12.822499, 18.8268, 0.5, 16.4485, -24.899399, 0.5, 0.5, 15.587199, 0.5, 19.5458, -24.899399, 0.5, 0.5, 18.8268, 0.5, 16.4485, 23.4059, 0.5, 8.7844, 21.461199, 0.5, 12.822499, -24.899399, 0.5, 0.5, 11.8467, 0.5, 22.0149, -24.899399, 0.5, 0.5, 15.587199, 0.5, 19.5458, -50, -0.5, -25.5, -50, 0.5, -25.5, -50, -0.5, 0.5, -50, -0.5, -25.5, -50, -0.5, 0.5, 50, -0.5, -25.5, -50, -0.5, 0.5, -24.899399, -0.5, 0.5, 50, -0.5, -25.5, -50, -0.5, -25.5, 50, -0.5, -25.5, -50, 0.5, -25.5, -50, -0.5, 0.5, -50, 0.5, 0.5, -24.899399, -0.5, 0.5, -50, -0.5, 0.5, -50, 0.5, -25.5, -50, 0.5, 0.5, -50, 0.5, 0.5, -50, 0.5, -25.5, -24.899399, 0.5, 0.5, -24.899399, 0.5, 0.5, -50, 0.5, -25.5, 24.955, 0.5, 0.5, -50, 0.5, 0.5, -24.899399, 0.5, 0.5, -24.899399, -0.5, 0.5, 50, -0.5, -25.5, -24.899399, -0.5, 0.5, 24.955, -0.5, 0.5, 50, -0.5, 0.5, 50, -0.5, -25.5, 24.955, -0.5, 0.5, 50, -0.5, -25.5, 50, -0.5, 0.5, 50, 0.5, 0.5, 50, -0.5, 0.5, 24.955, -0.5, 0.5, 24.955, 0.5, 0.5, -50, 0.5, -25.5, 50, -0.5, -25.5, 50, 0.5, -25.5, -50, 0.5, -25.5, 50, 0.5, -25.5, 50, 0.5, 0.5, -50, 0.5, -25.5, 50, 0.5, 0.5, 24.955, 0.5, 0.5, 50, -0.5, -25.5, 50, 0.5, 0.5, 50, 0.5, -25.5, 50, -0.5, 0.5, 24.955, 0.5, 0.5, 50, 0.5, 0.5)
+
+[node name="Zone_Testing" type="Node3D" unique_id=1428032686]
+
+[node name="Environment_Outside" parent="." unique_id=291372822 instance=ExtResource("1_4csre")]
+
+[node name="TP-Player3D" parent="." unique_id=272946392 instance=ExtResource("1_srhe5")]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=193188355]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1778881651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0.050000004)
+size = Vector3(0.1, 1.6, 0.2)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=216160378]
+transform = Transform3D(1, 0, 0, 0, 0.7071067, -0.70710677, 0, 0.70710677, 0.7071067, 0, 2.0646448, 0.5353553)
+size = Vector3(0.1, 1.6, 0.2)
+
+[node name="Roof" type="Node3D" parent="." unique_id=1120191223]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="RoofWindows" type="Node3D" parent="Roof" unique_id=1852295510]
+
+[node name="RoofWindow" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1443874259]
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow2" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=714054075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow3" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1149817857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow4" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=36659401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow5" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=2043536869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow6" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1458974205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow7" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=417828712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow8" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1766717141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4000001, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow9" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=694442633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow10" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1220660863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow11" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1574806661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow12" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=243489896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow13" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1906742719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow14" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1786793290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow15" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=807471358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow16" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=837874950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8000002, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow17" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=199733286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow18" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1034150795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow19" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1412353405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow20" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1074320769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow21" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1587346034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow22" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=137188645]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow23" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=21677965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow24" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1813387689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow25" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=413091619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow26" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1672354370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow27" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=265395251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow28" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=450568995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow29" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1470198734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow30" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=731872454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow31" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1674334248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow32" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1095019102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow33" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=970997301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow34" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1021928682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow35" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=2084025043]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow36" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=916352169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow37" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=2034559545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow38" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=443352688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow39" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=733357964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow40" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1011514273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow41" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=722717330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow42" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1644292080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow43" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1846053962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow44" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1027726901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow45" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=748914793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow46" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=826251838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow47" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1966738732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow48" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=136607611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow49" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=11489621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow50" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1256451847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow51" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=439808049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow52" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=783087990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow53" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1553296456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow54" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=824999847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow55" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=643894590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow56" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=954639152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow57" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=510002860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow58" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=532894560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow59" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=509459068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow60" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=530559142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow61" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=273748949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow62" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1113878747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow63" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=159511210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow64" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=365568355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow65" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=795653459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow66" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=248924145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow67" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1405400158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow68" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1057773168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow69" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1022133397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow70" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=759229723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow71" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=868023872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow72" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=960935366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow73" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=444553364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow74" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1222787114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow75" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=922217133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow76" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1641116819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow77" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=763258707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow78" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1212269751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow79" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=590192178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow80" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=327113479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow81" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1024438620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow82" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1939889494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow83" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=173119066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow84" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=635922299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow85" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1739598812]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow86" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1088811566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow87" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1041186592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow88" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1349538890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow89" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1191944670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow90" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1656259098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow91" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1185892694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow92" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=858464543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow93" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=754464583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow94" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=2028607650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow95" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=2066585815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow96" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1223304505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow97" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1916559893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow98" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=644944288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow99" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=2070230734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow100" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=479164618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow101" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1478868011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow102" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=820331215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow103" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1618397639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow104" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=583199932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow105" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=264853852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow106" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=2030884420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow107" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1777568022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow108" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1923663052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow109" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=169603943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow110" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=332553471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow111" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1242547048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow112" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1644281499]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow113" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=665871775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow114" type="MeshInstance3D" parent="Roof/RoofWindows" unique_id=1033247141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindows2" type="Node3D" parent="Roof" unique_id=1162042864]
+
+[node name="RoofWindow15" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=475298000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow16" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1296609248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.599998, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow17" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1673051369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow18" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=728717014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.199999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow19" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1462105771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow20" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=543637031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow21" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=156888734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow22" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=670372096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow23" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1006916407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow24" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=662964208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow25" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1226073845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow26" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=710101467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow27" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1305257974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.599998, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow28" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1838722175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow29" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=560636501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow30" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=597674440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow31" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1492313585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow32" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=189202802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.599999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow33" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=655242093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow34" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=42322692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow35" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=2017696974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow36" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=496209327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow37" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=181910396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.599999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow38" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1679521267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow39" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=187499317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow40" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=955553495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow41" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1346850350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow42" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1602346449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow43" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=985907780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.599999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow44" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1728287736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow45" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1517779754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow46" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=24104760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow47" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=4250686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow48" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=2082783397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.599999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow49" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1083993581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow50" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=50826196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow51" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1864814546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow52" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=816881722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow53" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1047312723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.599999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow54" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1424028824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow55" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1964493585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow56" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1744890845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow57" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=183455303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow58" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=46973076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow59" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1046818857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.599999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow60" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=712882496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow61" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1867718783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow62" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=341161166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow63" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1318633664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow64" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=513307440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.599999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow65" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=31820050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow66" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1506956504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow67" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=641145483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow68" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=838224280]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow69" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=399962072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.599999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow70" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1513934250]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow71" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1022123554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow72" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1354253067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow73" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1941311985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow74" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=188070565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow75" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=216250883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5999994, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow76" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=353778051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.3999996, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow77" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1968211768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow78" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1854128904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow79" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=967996623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow80" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=25120940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5999994, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow81" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=351888160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3999996, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow82" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=2138558581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow83" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1926201818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow84" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1163861262]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow85" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1440515298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5999994, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow86" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=996249189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3999996, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow87" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=160923215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.199999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow88" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=95800076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow89" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=612673720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow90" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1144906652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.799999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow91" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=577120066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6000004, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow92" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=413148405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3999996, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow93" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=896552334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.199999, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow94" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1817497575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow95" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=946255618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7999992, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow96" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=606695890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6000004, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow97" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=487053738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3999996, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow98" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=181262175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1999989, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow99" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=2090548985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow100" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1725242016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7999992, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow101" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1077845633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6000004, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow102" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=831746890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3999996, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow103" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=478409288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1999989, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow104" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1782952393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow105" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=283752356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow106" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1670604636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7999992, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow107" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1280511990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6000004, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow108" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=2072691424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3999996, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow109" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1027073471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1999989, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow110" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1138473252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow111" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=560134667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79999924, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow112" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=195547300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6000004, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow113" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1384800922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.39999962, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="RoofWindow114" type="MeshInstance3D" parent="Roof/RoofWindows2" unique_id=1483748073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19999886, 0, 0)
+mesh = SubResource("ArrayMesh_4csre")
+skeleton = NodePath("../../..")
+
+[node name="CSGCombiner3D2" type="CSGCombiner3D" parent="Roof" unique_id=1089756771]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Roof/CSGCombiner3D2" unique_id=197885446]
+transform = Transform3D(1, 0, 0, 0, 0.9659258, 0.25881904, 0, -0.25881904, 0.9659258, -1.2000006, -0.35, -1.5000001)
+size = Vector3(40.100002, 0.1, 3.3)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Roof/CSGCombiner3D2" unique_id=917229614]
+transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, -1.2000006, 2.5500002, 2.7000003)
+size = Vector3(40.100002, 0.1, 3.3)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2132434677]
+
+[node name="CSGBakedMeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=242210764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3, 0)
+mesh = SubResource("ArrayMesh_af7da")
+skeleton = NodePath("../../../..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1357299561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3, 0)
+shape = SubResource("ConcavePolygonShape3D_4csre")

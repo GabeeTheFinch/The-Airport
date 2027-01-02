@@ -5,6 +5,7 @@
 [ext_resource type="Material" uid="uid://bicuytk2megcw" path="res://Textures/Placeholders/PlaceHolder_material_3.tres" id="3_0knst"]
 [ext_resource type="PackedScene" uid="uid://c0vhvsln0kntr" path="res://Items/Item_Test.tscn" id="3_k0eh3"]
 [ext_resource type="Material" uid="uid://dd4xwrwmwhmmj" path="res://Textures/Placeholders/PlaceHolder_material_1.tres" id="4_k0eh3"]
+[ext_resource type="PackedScene" uid="uid://cj21jlkxa6wwf" path="res://Models/Placeholders/error.tscn" id="4_ucsoy"]
 [ext_resource type="Environment" uid="uid://dk2ck6n8ed5vv" path="res://Levels/Environments/Base_environment.tres" id="6_qf0od"]
 [ext_resource type="AudioStream" uid="uid://dc6ihitg5brgr" path="res://Audio/Music/ambient/TimorianAmbientMusic.WAV" id="7_nl306"]
 [ext_resource type="AudioStream" uid="uid://cf8cwl6hcnbjg" path="res://Audio/Interfaces/BadSound.WAV" id="8_yc0b1"]
@@ -185,6 +186,9 @@ transparent_bg = true
 handle_input_locally = false
 size = Vector2i(850, 648)
 render_target_update_mode = 4
+
+[node name="ERROR" parent="ItemVisualContainer/SubViewportContainer/SubViewport" unique_id=55207419 instance=ExtResource("4_ucsoy")]
+visible = false
 
 [node name="PivotPoint" type="Node3D" parent="ItemVisualContainer/SubViewportContainer/SubViewport" unique_id=1628486858]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)

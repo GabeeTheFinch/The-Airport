@@ -88,16 +88,16 @@ func actions_Handler(delta) -> void:
 	else:
 		Character.velocity.y -= gravity * delta
 		
-	if Direction.length() > 0.2:
+	if Direction.length() > 0.5:
 		var last_Direction = Direction
 		CharacterModel.global_rotation.y = lerp_angle(CharacterModel.global_rotation.y, Vector3.BACK.signed_angle_to(last_Direction, Vector3.UP), 5 * delta)
 	
-	if Character.velocity.length() > 0.5:
+	if Character.velocity.length() > 0.5 and !IsRunning :
 		Animation_Component.Current_Player_State = Animation_Component.STATE.WALKING
+	elif IsRunning and Character.velocity.length() > 0.5 :
+		Animation_Component.Current_Player_State = Animation_Component.STATE.RUNNING
 	else:
 		Animation_Component.Current_Player_State = Animation_Component.STATE.IDLE
-	if IsRunning:
-		Animation_Component.Current_Player_State = Animation_Component.STATE.RUNNING
 
 	
 	if Input.is_action_pressed("Action_Interact") and !!Input.get_mouse_mode() == Input.MOUSE_MODE_CAPTURED:

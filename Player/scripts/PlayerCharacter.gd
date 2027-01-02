@@ -49,6 +49,7 @@ func Handle_Animator() -> void:
 	Animation_Component.Animation_Blend_Speed = Animation_Blend_Speed
 	if Intro and not Debug_Mode:
 		Animation_Component.Intro()
+		$AudioStreamPlayer.play()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

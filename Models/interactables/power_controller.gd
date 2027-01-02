@@ -38,7 +38,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			TurnOn()
 		if not FlashlightGiven and Item:
 			var Newitem = Item.duplicate()
-			Character.Inventory_Component.SubViewPortItem.add_child(Newitem)
+			#Character.Inventory_Component.SubViewPortItem.add_child(Newitem)
 			Character.Inventory_Component.AddItem(Newitem)
 			Character.Controller_Component.Can_Use_Light = true
 			FlashlightGiven = true

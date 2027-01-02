@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cj21jlkxa6wwf"]
+
+[ext_resource type="PackedScene" uid="uid://cwyt5xaj1df0p" path="res://Models/Placeholders/ERROR.glb" id="1_x78pw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_081nh"]
+albedo_color = Color(1, 0, 0.03378868, 1)
+emission_enabled = true
+emission = Color(1, 0, 0, 1)
+emission_energy_multiplier = 16.0
+
+[node name="ERROR" unique_id=55207419 instance=ExtResource("1_x78pw")]
+
+[node name="Plane" parent="." index="0" unique_id=783264457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+layers = 1023
+surface_material_override/0 = SubResource("StandardMaterial3D_081nh")
